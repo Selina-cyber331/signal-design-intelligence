@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-11-28T05:23:23.025311+00:00",
+  "updatedAt": "2026-11-29T04:26:02.130026+00:00",
   "articles": [
+    {
+      "id": "rss_07eeb28f313fce0386ef",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "category": "tech",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T22:28:01+00:00",
+      "added": "2026-11-29",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Iran reportedly used Starlink in military operations against U.S.",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5c857c161b48d83c621c",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "category": "tech",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T20:45:00+00:00",
+      "added": "2026-11-29",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic denies that Claude is ‘trained to sabotage work’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c7491184cda9ce6c202a",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "category": "tech",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T17:46:47+00:00",
+      "added": "2026-11-29",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_04f962cc6296d7a00aa5",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "category": "tech",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "source": "TechCrunch",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T16:43:39+00:00",
+      "added": "2026-11-29",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：This new sports app is designed specifically for women’s sports",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_80b9b5cfe2b9dddcad85",
+      "title": "Apple's iPhone 18 Expected to Launch Early 2027 - Wisevoter",
+      "category": "tech",
+      "summary": "Apple's iPhone 18 Expected to Launch Early 2027 Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZUsxRHVoNUh1aGtpeklHdlZYT2JsWFJOZVJ2UC1DOWYxc2JNWmFQMHRPZlEzeFFQanNRbHVLYTFWOEY0ZGIzMkpJYTRFWjk0d2NuQ09xYVJqVDk1UGlUX2JjVFlCb21rUVFOM2NnWWRLUlpaQXR1aUVIRzJQSGtlMkZINWxoTnZk?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T16:23:58+00:00",
+      "added": "2026-11-29",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple's iPhone 18 Expected to Launch Early 2027 - Wisevoter",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ab9a2586a3964a5c4a3f",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "category": "tech",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "date": "2026-11-28",
+      "publishedAt": "2026-11-28T14:00:00+00:00",
+      "added": "2026-11-29",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_2cd63b12fbc02eb98e13",
       "title": "IPhone 20 Pro Leak Hints at Ceramic Design and Limited Production for Apple's 2027 Launch - Mashable India",
@@ -16920,7 +17040,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 1,
+  "newCount": 6,
   "sourcesChecked": 7,
-  "archivedDays": 40
+  "archivedDays": 41
 }
