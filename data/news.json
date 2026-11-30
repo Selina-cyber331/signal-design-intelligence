@@ -1,6 +1,247 @@
 {
-  "updatedAt": "2026-11-29T04:26:02.130026+00:00",
+  "updatedAt": "2026-11-30T04:57:00.879694+00:00",
   "articles": [
+    {
+      "id": "rss_6a014616bc93495019f1",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "category": "tech",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T00:00:00+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e37be508c4f183d3882e",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "category": "tech",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T21:54:57+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6473986d78a484aca225",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "category": "tech",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T21:29:31+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Whatever you do with AI, don’t use it to secretly record your dates",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9f351d84e565b7c02b82",
+      "title": "Is the newsletter business slowing down?",
+      "category": "tech",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T20:20:12+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Is the newsletter business slowing down?",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a84a4ab41317b7571c8a",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "category": "tech",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T19:46:59+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b6b5593db7dc493daa34",
+      "title": "Trump-backed crypto token takes another dive",
+      "category": "tech",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T18:38:49+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Trump-backed crypto token takes another dive",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e36a1e81c2383d7d98e7",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "category": "tech",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T18:00:00+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d74f80431fe2ad3b642f",
+      "title": "Creative Director, Digital Platforms - OpenAI",
+      "category": "ai",
+      "summary": "Creative Director, Digital Platforms OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLW9TMWpjUEs3Ym5DUzVXaV9mZzVnMVF2aG8yNWg2VGVNeWVaYWZDcVQzaTBuQXcyNHdFakIzRDFNZUtsSmdtaVZ3bTlpWjFyaVIyUEF3VWNyU1Zhallhajk0Q185Mzh3QmFXNWZGVEUtb3lXa1RackVCUkhqMVRqV2N0aw?oc=5",
+      "source": "OpenAI",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T17:50:39+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Creative Director, Digital Platforms - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_59ec651606141b4ea4bf",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "category": "tech",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T17:35:00+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cf335303aa4be93af8c1",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "category": "tech",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T17:06:00+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3ea1e7edc2eb03fe15da",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "category": "tech",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T15:36:00+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e80ff31d93f27e388658",
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "category": "tech",
+      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "source": "TechCrunch",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T15:04:15+00:00",
+      "added": "2026-11-30",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The best gadgets to gift the readers in your life this holiday season",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_07eeb28f313fce0386ef",
       "title": "Iran reportedly used Starlink in military operations against U.S.",
@@ -17040,7 +17281,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 6,
+  "newCount": 12,
   "sourcesChecked": 7,
-  "archivedDays": 41
+  "archivedDays": 42
 }
