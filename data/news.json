@@ -1,6 +1,466 @@
 {
-  "updatedAt": "2026-11-30T04:57:00.879694+00:00",
+  "updatedAt": "2026-12-01T12:50:38.822303+00:00",
   "articles": [
+    {
+      "id": "rss_92c2f8f5754bcc733261",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "category": "tech",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:30:00+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f9a6195fc96e30fe5448",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "category": "tech",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_44d63793c66f97d08c24",
+      "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+      "category": "tech",
+      "summary": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+      "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T06:54:40+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Eight Sleep offers free replacements after update disables some of its older devices",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c6cc3bd2547505932b8c",
+      "title": "Introducing Playground in India: Create and play custom games - blog.google",
+      "category": "ai",
+      "summary": "Introducing Playground in India: Create and play custom games blog.google",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYmVtTm5mMVp6RTNEcHFPV3BCSE9kZFRZbVRIMks5aXZmaUJqRUF5YTNzOTNFYTU5c29mNTB1ZmxXWWdQZUlwalZ4c1k3U296MjdCOFBJMzh4VHQ2bDFrcm5GS1NsN2RXTnZkcW5aOThWMlhORXRGRFNZLTE1ZDE1M2VoYi1RNG02TDFRRDhtSzBVdUJQd01aLUw1RnlMMmNiVXJ6V1RKOVBHT0RRM3dEMTVHVHBYSDg?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T06:24:16+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing Playground in India: Create and play custom games - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4c295a399c1c40fb4b44",
+      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "category": "tech",
+      "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T06:00:00+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_620db8a84b9c9f7e3090",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "category": "tech",
+      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T23:27:25+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Allstate’s tech outage enters second week as some systems come back online",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9f43a31fcec9844f34c6",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "category": "tech",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T22:40:40+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nine European gadgets worth gifting this holiday season",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e2002fc99abed72cb64c",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "category": "tech",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T21:17:40+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4c3ca3d2caf41c95d197",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "category": "tech",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T20:59:55+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_932d561ad068be262e6f",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "category": "tech",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T20:09:28+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a467e68c7b52d6fd9139",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "category": "tech",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T19:14:57+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Automattic’s troubles continue with more layoffs, sources say",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_35c5fda52dbc41ebda13",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "category": "tech",
+      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T17:28:24+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：UK says cyberattack on pensions department was ‘AI-enabled’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f68ec0d8a181afb574c0",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "category": "tech",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：New AI-driven chemistry discovery points the way to ‘alien science’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9d846f59c947a3281110",
+      "title": "Google backtracks on controversial AI training policy",
+      "category": "tech",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T16:44:41+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google backtracks on controversial AI training policy",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_bd9f93b4582b0fc33924",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "category": "tech",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T16:15:45+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia tightens chip controls with new hires and tracking requirements",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_01f3ac98840a1c4c3d04",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "category": "tech",
+      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T16:05:58+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a322b414b5a48c8abd8c",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "category": "tech",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T15:59:45+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b1ae2c3dfa1beb09630a",
+      "title": "Most adults would rather quit social media than comply with digital ID age checks",
+      "category": "tech",
+      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age-checking rules.",
+      "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T15:57:46+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Most adults would rather quit social media than comply with digital ID age checks",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2d15762fd8acb6228877",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "category": "tech",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T15:45:19+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e2ba65e91af56bdc5202",
+      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+      "category": "tech",
+      "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T15:30:00+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5ac699ef2ebbcb8ef84b",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "category": "tech",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T15:05:53+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple strikes deals with news publishers to make Siri AI more useful",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c369ce03e842247df3c7",
+      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+      "category": "ux",
+      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+      "source": "Smashing Magazine",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T10:00:00+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "UX方法"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_72bb3d796af2fc67dfeb",
+      "title": "Amazon launches AI-powered office apps to challenge Microsoft - National Technology News",
+      "category": "tech",
+      "summary": "Amazon launches AI-powered office apps to challenge Microsoft National Technology News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN2VpRUlKTVBhZ2dZbFZEcnZQSEF0QXM2ZTFzekdvTlJZYzVHa2tqQ1BHemRUUGphRU1IajFQWFJ6ZWFBMUtrdERJMDNUYmpnMkhpMVpwczJzMmlDTWI1YVBLOENSTXdudzZ1di1pN05nRWpNZFFWRHJfR2pnQUZlTHZYUTBSME9vaDlKS0JjWWFPVUpiaS1JZ0NoLUkzLVU?oc=5",
+      "source": "National Technology News",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T09:46:04+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Amazon launches AI-powered office apps to challenge Microsoft - National Technology News",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_6a014616bc93495019f1",
       "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
@@ -1846,6 +2306,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Apple to Launch iPhone 18, New MacBook Neo and More Products in Early 2027 - Deccan Chronicle",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1ad26350d9005eebcf00",
+      "title": "A more tailored Google Search that’s uniquely yours - blog.google",
+      "category": "ai",
+      "summary": "A more tailored Google Search that’s uniquely yours blog.google",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZU5QOEctOUFCay04Z0xyZ0NNQmVGcDlhUnNlVjJBOWhBQ1cxV19sT1Y0RGh0XzBmbkIwRzljQlhnWnFIbVlDazljWXdRRG1LWEZlNzk5MVZxOGphYkhuLVBlNVBQSGhuMF9PQkwxUi1IdWpVVGZrSndBM3JwZFNiejUtZ205NUZuVm15WDE3dFhxM1doaVRUU3lOblhqNnl6dFE?oc=5",
+      "source": "blog.google",
+      "date": "2026-11-23",
+      "publishedAt": "2026-11-23T08:00:00+00:00",
+      "added": "2026-12-01",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：A more tailored Google Search that’s uniquely yours - blog.google",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -17281,7 +17761,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 12,
+  "newCount": 24,
   "sourcesChecked": 7,
-  "archivedDays": 42
+  "archivedDays": 43
 }
