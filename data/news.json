@@ -1,6 +1,548 @@
 {
-  "updatedAt": "2026-12-01T12:50:38.822303+00:00",
+  "updatedAt": "2026-12-02T18:59:43.577863+00:00",
   "articles": [
+    {
+      "id": "rss_83f21036e79e476cb865",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "category": "tech",
+      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T18:35:45+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_dfdd445c1fff68bfb3e5",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate - blog.google",
+      "category": "ai",
+      "summary": "Introducing Gemini 4 Live and Gemini 4 Live Translate blog.google",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T17:16:34+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing Gemini 4 Live and Gemini 4 Live Translate - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6ad82fbea3b2b24626a7",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "category": "tech",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T17:02:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4a6343ae12abbd20a80d",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "category": "tech",
+      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T17:00:02+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Android’s new voice broadcasting feature could make noisy places more accessible",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6e3bc9978a45e51466ef",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "category": "tech",
+      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T16:55:23+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5dc2d03639698667972e",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "category": "tech",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Instagram cracks down on undisclosed realistic AI-generated content",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c878f4125e7fafaf75a0",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "category": "tech",
+      "summary": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T14:50:26+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ae9353f375f66220d142",
+      "title": "Bringing dots to more people in ChatGPT - OpenAI",
+      "category": "ai",
+      "summary": "Bringing dots to more people in ChatGPT OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T14:35:41+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Bringing dots to more people in ChatGPT - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4847c88faa930e701a8e",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "category": "tech",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T14:35:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI rolls out Dots agent to ChatGPT Plus",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e54b7b3c324b8b653849",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "category": "tech",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T14:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AWS is making Anthropic Claude available on-premises for the first time",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_eae35794ca105f48739b",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "category": "tech",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T13:01:50+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品",
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_55588acc2132b4b99f56",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "category": "tech",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T13:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_469aead864e751362dd4",
+      "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+      "category": "tech",
+      "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+      "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T13:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_830e6058a08f8962ec95",
+      "title": "Motional goes driverless in Las Vegas",
+      "category": "tech",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T13:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Motional goes driverless in Las Vegas",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_32259ef0be8496458c1d",
+      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "category": "tech",
+      "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
+      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T07:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Europe’s Planet A looks beyond climate tech with new $215M fund",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f9d9e6768deb24ccc30b",
+      "title": "OpenAI and AWS expand partnership at re:Invent - OpenAI",
+      "category": "ai",
+      "summary": "OpenAI and AWS expand partnership at re:Invent OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T02:52:05+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI and AWS expand partnership at re:Invent - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4c0b8e27836f0b71786a",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "category": "tech",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T23:25:16+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：You can now use Claude by talking to your Apple Watch",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6824be4ad23fbf358178",
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "category": "tech",
+      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T23:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tariffs and taxes push battery prices up, but maybe not for long",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5fa042378b5b3755de81",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "category": "tech",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T21:31:12+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：SpaceX is planning to launch $19 billion of chips into space every year",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5af77582d648d8802e39",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "category": "tech",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T21:21:29+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "隐私安全",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidd",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_72cbdb7ba68a8b1adcae",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "category": "tech",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T20:50:04+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：There’s a lot of open-source robotics data all of a sudden",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9fb8d0d50840607f7eaf",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "category": "tech",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T20:16:23+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_801ebcf7d3abf6189db9",
+      "title": "Product Manager, Healthcare - OpenAI",
+      "category": "ai",
+      "summary": "Product Manager, Healthcare OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Nnl2VVNBQV9XYmVla2pVcjFDVC1ZMVJoTjA1STRicDNXVFVPRXRidXVzbl9XQkw1UnlaelZJV3NQd2g4ZFZmVmFDbkhWTFNCVThFRHlOUVd3V1FxdDZnZUxNbUt6SDVPYjNEM2V3Ul9QM3B1Mlo4?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T19:20:55+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Product Manager, Healthcare - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_671232a6498793e0f6b0",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research - blog.google",
+      "category": "ai",
+      "summary": "CellGemma: Predicting cell responses to help accelerate cancer research blog.google",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHo4RUROaEh3RXFQZXF4SHpWRzBWWEdMQjhEYnZlaDZBU1hJOVgzOFpReklIbi1DdTkyMl9waFRyMFp2Q3ZoNzBibHhlOVczRkFOTHJYa1ZlLVBUWGFTYkY1ZFp5dF9qbjFzUXhLVlNOMGJiOHhhb0Npd09hU2plUkc1ZlBPQUJqQmVDbA?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T17:04:45+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：CellGemma: Predicting cell responses to help accelerate cancer research - blog.google",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a99ca6141ca5e67b6206",
+      "title": "Figma for Developers: A Practical Guide to Dev Mode - Figma",
+      "category": "figma",
+      "summary": "Figma for Developers: A Practical Guide to Dev Mode Figma",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iX1gwN3Fxd0JhTllsWF8yQU1xaUVpTlF3Nzh4MnV0SDFJUkJmUURYa0NoN1U2VFJYZnlweGQ3R3lpYkQ0WmF0ZDl4NDBzNmFFSWpMeHdNU3QzUTlsVmxNckx4MDE5MGFzMllLcQ?oc=5",
+      "source": "Figma",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T16:43:44+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "设计开发交付"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Figma for Developers: A Practical Guide to Dev Mode - Figma",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5d9c7a5a925fdd271c73",
+      "title": "Build your audience and measure performance with new Search updates - blog.google",
+      "category": "ai",
+      "summary": "Build your audience and measure performance with new Search updates blog.google",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOczc4aU5jbnRPMW5zUjhGRFRqRVhrVWtmOUpQQXBuMF9YWFRqaEt2YUMzaDh4MEhfNXdDdGwzOVczRlRXbmdYTS0xbk5zb0lCRFNLbzNRVWJBQXA3amlZaDFxc0RfQkM1cGV6YXlXNXA2bllWNVFIX0FaeVd1VktBRkNVRnVnVGl5cDFSaWN5aw?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T13:47:27+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Build your audience and measure performance with new Search updates - blog.google",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f31b05461d48b9995ec9",
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "category": "ux",
+      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "source": "Smashing Magazine",
+      "date": "2026-12-01",
+      "publishedAt": "2026-12-01T10:00:00+00:00",
+      "added": "2026-12-03",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "UX方法"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "priority": 4,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_92c2f8f5754bcc733261",
       "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -17761,7 +18303,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 24,
+  "newCount": 27,
   "sourcesChecked": 7,
-  "archivedDays": 43
+  "archivedDays": 44
 }
