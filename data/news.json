@@ -1,6 +1,487 @@
 {
-  "updatedAt": "2026-12-02T18:59:43.577863+00:00",
+  "updatedAt": "2026-12-03T22:41:55.840871+00:00",
   "articles": [
+    {
+      "id": "rss_becde32a012472f9dc4a",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "category": "tech",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T22:22:38+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_49a0d11ed69e597ceb0f",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "category": "tech",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T22:10:01+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ac4e21d6b405cc859bb4",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "category": "tech",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T21:58:21+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_49418480e7678c62843e",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "category": "tech",
+      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T21:43:28+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c2744d120acefdbe04a9",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "category": "tech",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T19:59:55+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The most important indicator in AI hasn’t turned red yet",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_97bb905d9251eec38f96",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "category": "tech",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T19:52:11+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_fbfb030732b65a13a163",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "category": "tech",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T19:10:41+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：YouTube TV’s base plan price is increasing by $7",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_eb7a14f1a9616db228e9",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "category": "tech",
+      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T19:02:41+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1c5c50d6b22978eefd2b",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators - blog.google",
+      "category": "ai",
+      "summary": "Try Pillowfort, an experimental game creation tool built with game creators blog.google",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSS1WMkhIaVhraFB0MllHUHAxTnlPZ09DbEp1eTJsWktzMEJZWVFnRjQ1WEd2MGxUdUttRVREV0dYTkF2bXpyNmI5T1d0OEFoWTJwX3FqNTN0UllLaWpKLUUzX2twZWgwWXBsUU9mX29wbUZGRUpIdnk3Q19oUGc3anZsZEtpVHo2Ujh4d3Bn?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T18:22:01+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Try Pillowfort, an experimental game creation tool built with game creators - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ffbe3f7cc0e123023aae",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "category": "tech",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T18:00:00+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google’s newest app is a collaborative game builder, Pillowfort",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_612f80fac101dbbd3d4d",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "category": "tech",
+      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:40:44+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_0e3e17e49971c058bd06",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "category": "tech",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:36:34+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：‘The board did not ask me to leave,’ Jensen Huang says",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_033a04c286a0fe701202",
+      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "category": "tech",
+      "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:25:40+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ea28b9fcdf7868e3a33c",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare - blog.google",
+      "category": "ai",
+      "summary": "Introducing MedGemma 2: our most advanced open model for healthcare blog.google",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWTBtc0tYMVdyeU4zaVBES2oxQm82MTEzWE9rV2REWHRqQ3EzcmhRM1ZEWXJIcy0xTEdwc3pXUnB5aWNMZkhpSEVMT2xWOWhyUlhEeU5pSmZFMUVVZWpmcWF3VWVLWlQ3TFh0Q2wtZnpFQndYbXc?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T17:11:40+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "模型能力"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing MedGemma 2: our most advanced open model for healthcare - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c83e68473e15ed618479",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "category": "tech",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T16:40:08+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Huang explains why Nvidia banned Megaspeed in June 2025",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b05f379eb97e924a7f1a",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "category": "tech",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T16:27:49+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7bdb6b01eff54a34d60a",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "category": "tech",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T15:48:02+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_79dfd93100b5ee0f4bb8",
+      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+      "category": "tech",
+      "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
+      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T15:44:54+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9f8a277397411bee8017",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "category": "tech",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T15:17:42+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Dew’s new web browser is an Arc alternative with AI agents",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_957505168ff770ad919e",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "category": "tech",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T14:20:33+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_528fe4653bc1bcd80595",
+      "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+      "category": "tech",
+      "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
+      "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T14:09:00+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b88a21c8af69c00a6818",
+      "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+      "category": "tech",
+      "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
+      "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_82df561fdcd5d967ea7d",
+      "title": "Get started with the Figma MCP server - Figma Learn",
+      "category": "figma",
+      "summary": "Get started with the Figma MCP server Figma Learn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQakZORVdnUGpETm1nQ1Fld1hVZlIzQk5uWUhvalNHRlh0Y0RzWGpscTFvNzZJWVJFcHlrUFlHQ0pBZzJKQWpRUzBucS1GdXBPR1pYNlBZdDA2bUNldzVxT3h5NUx3cFVOMjlnb1lrc1U0a29kUk9EdEg4Qy1Ma3hzTFpibWszbTE2UmRpOHR2MlMxdHVPdjVvQw?oc=5",
+      "source": "Figma Learn",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T02:46:56+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Get started with the Figma MCP server - Figma Learn",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_67dd01b1a24243768a89",
+      "title": "How We Secure Figma’s Multiplayer Agent Platform - Figma",
+      "category": "figma",
+      "summary": "How We Secure Figma’s Multiplayer Agent Platform Figma",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbTZpb0pIdndoOXEtWkFVMDVtRkF1UkJjeWE0R1czZjNqLThOQjhtQVI3ZmtEX3lwSkpsZUNBYU0xUXUxZzlLS2NUM1NXcVdMelAzR1RfbmpiVUo2RVJRUzdCdjY4QllKMEVERzljVUtOWWhwRk0zVko1aW5ESlZiag?oc=5",
+      "source": "Figma",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T19:37:14+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：How We Secure Figma’s Multiplayer Agent Platform - Figma",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_83f21036e79e476cb865",
       "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
@@ -741,6 +1222,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ab8de26b567d5d9a838a",
+      "title": "Creative Director, Data and Interactive Visualization - OpenAI",
+      "category": "ai",
+      "summary": "Creative Director, Data and Interactive Visualization OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOemJ3d05ySTB4c2t4OG5SYm10Q0lpU3NMYzR0VTBPRHVsNGNGa2pZWjNZWnhTYjJGd21ma2lPMDBpdFlKUFd3dEVnenFjWXN0empUeHBkYWF1VDh3TGZwbGNmN3h3WENWVUIzT2t1Q2NIMFJoS0lpX0poeE1lR2hFUmNQMF9LZHp2dGpxcVlSSnd1S2NjYmhpRl9B?oc=5",
+      "source": "OpenAI",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T19:33:48+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Creative Director, Data and Interactive Visualization - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -18303,7 +18804,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 27,
+  "newCount": 25,
   "sourcesChecked": 7,
-  "archivedDays": 44
+  "archivedDays": 45
 }
