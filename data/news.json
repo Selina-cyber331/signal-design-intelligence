@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-03T22:41:55.840871+00:00",
+  "updatedAt": "2026-12-04T11:56:20.085499+00:00",
   "articles": [
+    {
+      "id": "rss_6e7f2548ce41b0c93d13",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "category": "tech",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:50:43+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e3899050c59b16e66dcc",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "category": "tech",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "source": "TechCrunch",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:38:56+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：T. Rowe Price raises $880M for late-stage startups",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4ff8cf4b214ecae0a55f",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "category": "tech",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:35:52+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_890a99e2021f3284f7e1",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "category": "tech",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:14:12+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a2213c1d927d2242f021",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "category": "tech",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T23:49:46+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Inference startup Baseten raises $3B at $30B valuation",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c3e4aaf4325d59e4972c",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "category": "tech",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T22:46:02+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_becde32a012472f9dc4a",
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -39,6 +159,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_73bed99e724fd777ca8a",
+      "title": "The latest AI news we announced in November 2026 - blog.google",
+      "category": "ai",
+      "summary": "The latest AI news we announced in November 2026 blog.google",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd09TXzl1bGkzcEtsZGdwa0FJTUljd1NwYVJmZ2FVMmhkRFJOUEZWVkxBcDlvVGotWms0VllGUWs3dHpNMGUtZmZuSjVsdE9wUXpHYVQtc3B6SUllLVlGMGtsWVNiSEpORks1MWtUQkZ4LVJNYnIxRDViNEZwTWN2VUhPQk5iNWR4aThUcA?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T22:02:14+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：The latest AI news we announced in November 2026 - blog.google",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -463,6 +603,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_0a0a6886bafd99830a6a",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+      "category": "ai",
+      "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWUm1xaGt3UV9iUUV0azVTSlFvTXBEWkFWcFVOS0RmblJBTDEwZVFLT3BpUUp4ZmNHcEowSXdEQlByVGlFU29DOTlnV0hubk5HenJXYjBOYWluTFhLZzFfalpR?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T00:35:55+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "自动化流程"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_67dd01b1a24243768a89",
       "title": "How We Secure Figma’s Multiplayer Agent Platform - Figma",
       "category": "figma",
@@ -760,6 +920,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Motional goes driverless in Las Vegas",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_915513e5b2c3895c7975",
+      "title": "Anthropic’s Responsible Scaling Policy - Anthropic",
+      "category": "ai",
+      "summary": "Anthropic’s Responsible Scaling Policy Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DUUtyMFRGQ1VkRVd3Z2F3R2xiYVh3RHhmc2drb0pvMGFFN0U0QzZYX1RXaDN2NHF6bGIzRTVCSWRJTmY2cWlMQmVINjRqRkFUaUJyQV9RZU16dVg3Z3E0Qy1R?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic’s Responsible Scaling Policy - Anthropic",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -1462,6 +1642,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Apple strikes deals with news publishers to make Siri AI more useful",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5b1699c69cbdaf7b8036",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google - The Verge",
+      "category": "tech",
+      "summary": "Amazon launches AI office apps to challenge Microsoft and Google The Verge",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHdkaloxUzFNSGpTdTJsSGQtVlZ3dmhOYXFlbFM5cTFBbnBHYlhsS0ljamc4cmI1VXNZSzg3RWFnTndJZ1hTVW82T3BWdzRWekpvSHRDbXNCNURQRFphNzBsbjRnVThBZVVnWFdPZnZyYk9QSGhxMmF2VUh3bkhCTEg0OTVvMVd2OGNON0VWNlZ2UQ?oc=5",
+      "source": "The Verge",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T13:14:30+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Amazon launches AI office apps to challenge Microsoft and Google - The Verge",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -2384,6 +2584,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Google Pixel 12 Expected G7 Chip, Android 18: Launch Date, Price, Specifications - Times Bull",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3d11878eac5d87fc4540",
+      "title": "Builder Education Lead - OpenAI",
+      "category": "ai",
+      "summary": "Builder Education Lead OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80ZHd0ODkwaEkxNnFkLTBOZl8zalRtWFFqTGpUSGJ0QkQwMll1Z2xuT1dJRl9US0VfdU9YVG9FWHJwc2xMbTR3U0psbGV3SjdaR0tvaTZtYW1aV0JGbHhsSFpsUGRFNFNfaWJObnFGenJyUQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-11-25",
+      "publishedAt": "2026-11-25T02:08:24+00:00",
+      "added": "2026-12-04",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Builder Education Lead - OpenAI",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -18804,7 +19024,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 25,
+  "newCount": 11,
   "sourcesChecked": 7,
   "archivedDays": 45
 }
