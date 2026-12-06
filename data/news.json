@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-05T05:02:00.442731+00:00",
+  "updatedAt": "2026-12-06T04:42:57.095938+00:00",
   "articles": [
+    {
+      "id": "rss_017358a6c7a25abb790a",
+      "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T23:36:23+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_161d5647ade10c8ae77d",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "category": "tech",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T20:22:40+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_85296651dc72c602f8a4",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "category": "tech",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T18:51:03+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_20963867a5c5946216a7",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+      "category": "ai",
+      "summary": "Joint statement from Anthropic and OpenAI on recent advances in cryptography Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T17:26:01+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_93a04f3f605b7e6b0024",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "category": "tech",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T17:00:00+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7262723950612882014b",
+      "title": "Jensen Huang does not recall",
+      "category": "tech",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T16:45:11+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Jensen Huang does not recall",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3eced24a05f90169b8eb",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "category": "tech",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T16:15:00+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Pebble’s $75 ring puts AI agents at your fingertips",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_300c22b63a2ab17d4826",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "category": "tech",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "source": "TechCrunch",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T15:18:36+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：8 more iPhone Duo apps that put its foldable screen to good use",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_5cdf148492d39dd7d211",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -19,6 +179,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f4bc824ed7ad5f8682ef",
+      "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T00:22:07+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -222,6 +402,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_a6dbe0ec650e10c223a0",
+      "title": "Claude and Figma: Set up the MCP server - Figma Learn",
+      "category": "figma",
+      "summary": "Claude and Figma: Set up the MCP server Figma Learn",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN01XZWgwbF9JOHN4TFhtNWpUS2RySjNGM0NERTc4MHNvOW9nWi1OMmhtWmZ4WExPckRCdzZTMzF2bjR3T0ZEckxMQ1JMNmI1el9jR0ZIVWZSXzJzYU10OVlfbVRwZHUwRGY3bFdUejhCTzhtVWI5YXlEclFTMzNEQ2ZteGtBNTBKUUlwTVE0RzdzQW05RzNNb2RB?oc=5",
+      "source": "Figma Learn",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:09:55+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Claude and Figma: Set up the MCP server - Figma Learn",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_6a5fb238fd859982b434",
       "title": "ChatGPT, Codex CLI, and Figma: Set up the MCP server - Figma Learn",
       "category": "figma",
@@ -239,6 +439,26 @@
       "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
       "takeaway": "先阅读原文核对事实；重点关注：ChatGPT, Codex CLI, and Figma: Set up the MCP server - Figma Learn",
       "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d3bc9a0e0a790dd6567c",
+      "title": "Sierra completes 3 months of work in 2 days with Codex - OpenAI",
+      "category": "ai",
+      "summary": "Sierra completes 3 months of work in 2 days with Codex OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RblQycUhUWFB0ekRnOXpvMzdtdk1sM253SjhzZU5tYm53eXZOTEJZbzcwaGJfTk1WTF9QVDRVODh2RUtDQTBzSWdTRkJRdkhESDRfNHo1MldHQVY2Wi0ta2xVWjlLbWt1bFVpQllSZC0yRDVXVlY3aG5n?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T00:43:48+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sierra completes 3 months of work in 2 days with Codex - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -879,6 +1099,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：Intuit and OpenAI build NightFalcon to secure complex workflows - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2f9db07973608c0598d5",
+      "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+      "category": "ai",
+      "summary": "Introducing GPT-6 Sol and Luna OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T20:00:00+00:00",
+      "added": "2026-12-06",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing GPT-6 Sol and Luna - OpenAI",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -19304,7 +19544,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 14,
+  "newCount": 12,
   "sourcesChecked": 7,
-  "archivedDays": 46
+  "archivedDays": 47
 }
