@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-06T04:42:57.095938+00:00",
+  "updatedAt": "2026-12-07T05:00:23.204476+00:00",
   "articles": [
+    {
+      "id": "rss_08dc425d8a05721292b2",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "category": "tech",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T21:42:49+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_67523233b08ae30d3d24",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "category": "tech",
+      "summary": "This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T21:03:40+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ac7ca8948f24eece5c5b",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "category": "tech",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T20:29:22+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_149ca9c3d2b2ba5d8afe",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "category": "tech",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T17:05:00+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6776b8e401d232876fc9",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "category": "tech",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T16:32:36+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_752d73fad07a0118bf93",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "category": "tech",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "source": "TechCrunch",
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T16:00:00+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Done obsessing over Spotify Wrapped? Meet the copycats",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_017358a6c7a25abb790a",
       "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
@@ -242,6 +362,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_37c87fd0c805e1fa6008",
+      "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWFdBM1hqMnAwZXRjbjNHQWE1OVlTblJNeDFwV1NMSE1aUVQtTVRnSFVhVVFLY0VEY1NkTGZKazd5anpyekNablpKdjdqbGpZY3JndkY1NUtQRHY1TFlxNS0wb1NOUkNXdUw4dXJJUEc?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T22:18:53+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_342378fb5fe87bcf5257",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "category": "tech",
@@ -419,6 +559,26 @@
       "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
       "takeaway": "先阅读原文核对事实；重点关注：Claude and Figma: Set up the MCP server - Figma Learn",
       "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8dfda75f04dd1cf6ab32",
+      "title": "UX Research Cheat Sheet - Nielsen Norman Group",
+      "category": "ux",
+      "summary": "UX Research Cheat Sheet Nielsen Norman Group",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvYWhuR2M3b09ZWS1UV2tkcjZzdTF4Z0JBdGxLRzg2djRiTHBWT1VyaDF3dU0wcGJvUTlUYW5UanpfOVEyTXdMa0d5S2NhOFlVYlcxY2Y1X1huZkV0MkVwUW4xVUhWWGFH?oc=5",
+      "source": "Nielsen Norman Group",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "added": "2026-12-07",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "用户研究"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：UX Research Cheat Sheet - Nielsen Norman Group",
+      "priority": 4,
       "analysisType": "规则初筛"
     },
     {
@@ -19544,7 +19704,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 12,
+  "newCount": 8,
   "sourcesChecked": 7,
-  "archivedDays": 47
+  "archivedDays": 48
 }
