@@ -1,6 +1,347 @@
 {
-  "updatedAt": "2026-12-07T05:00:23.204476+00:00",
+  "updatedAt": "2026-12-08T08:55:28.219888+00:00",
   "articles": [
+    {
+      "id": "rss_85413650d7243af803bc",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "category": "tech",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T23:21:34+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Instinct and DoorDash team up for agent-led deliveries",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a15dd80b0e7a4b6558ce",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "category": "tech",
+      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T21:52:18+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_73a2af5e970318080959",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "category": "tech",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T21:23:35+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2a914481fc66acaf91bf",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "category": "tech",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T20:00:00+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Suno wants to redefine what counts as AI-generated music with new label",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b12b3fc2c366769c8ce0",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "category": "tech",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T19:56:22+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a8beef67069373b25c61",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "category": "tech",
+      "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T18:39:09+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e15ca5ff014f34c9791b",
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "category": "tech",
+      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T18:37:57+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ac61887f54addb78c45c",
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "category": "tech",
+      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T17:00:03+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ed7f9a3b4fc11ec54c3b",
+      "title": "Reddit tightens teens’ access to chat, mature content, and more",
+      "category": "tech",
+      "summary": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T17:00:00+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Reddit tightens teens’ access to chat, mature content, and more",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_152c2e8b3f1086cb8c06",
+      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+      "category": "tech",
+      "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T16:46:51+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_914a9b9f803aba21e3f0",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "category": "tech",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T15:47:33+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_38b94162b19a6d54a750",
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "category": "tech",
+      "summary": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:35:25+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The New York Times is acquiring Letterboxd for $330M",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_32c3bfc7ab79404a92d5",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "category": "tech",
+      "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:33:53+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：DoorDash data breach leaks over 273M users’ addresses",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_fb957c4154a8e0ea9189",
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "category": "tech",
+      "summary": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:18:44+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：LG’s battery business resumes partial production after cyberattack",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cd7515ceffda52eac296",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "category": "tech",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:09:15+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla, SpaceX call off merger over disagreements on valuation",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_edae2a2a7e075242567d",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "category": "tech",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T14:00:00+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cohere updates its open source transcription model, launches a nano version",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1a1ac268f3da9c417561",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "category": "tech",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T13:00:00+00:00",
+      "added": "2026-12-08",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_08dc425d8a05721292b2",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -19704,7 +20045,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 8,
+  "newCount": 17,
   "sourcesChecked": 7,
-  "archivedDays": 48
+  "archivedDays": 49
 }
