@@ -1,6 +1,527 @@
 {
-  "updatedAt": "2026-12-08T08:55:28.219888+00:00",
+  "updatedAt": "2026-12-09T08:24:38.210583+00:00",
   "articles": [
+    {
+      "id": "rss_e4b1db0a049dafed2ebe",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "category": "tech",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T23:54:44+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_05e2f80360a32b1fcd23",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "category": "tech",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T23:06:51+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_dd3d1618f7dad082a12c",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "category": "tech",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T22:54:27+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_51591f82a219b5faa218",
+      "title": "Apple's Robotic HomeView Smart Display Targets 2027 Launch - The Tech Buzz",
+      "category": "tech",
+      "summary": "Apple's Robotic HomeView Smart Display Targets 2027 Launch The Tech Buzz",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblhETWUybjE5ZEFkTkhrOEkyR2FaWWlKekdSb1VzcEl4ZGRkM19iaHc1cEVDZWxNMnJ0SlVQMDBEMUFkTnpJRnVaV0VrMjBmek95b1VnVzUydXotdzZGNkx4YVQ1UXBJSE9aTUtCaklPckc3YXNUaFhoSTNVdHdaNTVZR0NwWWRsejlIcXdNemM2Yi1GM3c?oc=5",
+      "source": "The Tech Buzz",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T22:03:29+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple's Robotic HomeView Smart Display Targets 2027 Launch - The Tech Buzz",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_70a52b27d0728d6a5e2b",
+      "title": "Vevo is shutting down in 2027",
+      "category": "tech",
+      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T21:26:35+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Vevo is shutting down in 2027",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e05ce4f4bf1715c583a7",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "category": "tech",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T21:20:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Making sense of Silicon Valley’s fears of broken web encryption",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1f59af601e3c9fc8428b",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "category": "tech",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T20:32:13+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Concept raises $18M to teach AI agents how to be good coworkers",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5284b774166dc01e157d",
+      "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg",
+      "category": "tech",
+      "summary": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T20:12:46+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a39445c19ef57fe949d8",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "category": "tech",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T20:08:46+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ec2a327a5350d16563cf",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "category": "tech",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T19:45:07+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_07ea584562d2d1fafe77",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak - OpenAI",
+      "category": "ai",
+      "summary": "Perplexity builds and secures AI search with Codex and Daybreak OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T18:36:20+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Perplexity builds and secures AI search with Codex and Daybreak - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_14478b200fef8933fa18",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "category": "tech",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T18:04:02+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6fb80c5c3152842cc8a2",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "category": "tech",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T18:00:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6ca2af52c95163591b65",
+      "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "category": "tech",
+      "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T18:00:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9ece53f10544f37a91cc",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini - blog.google",
+      "category": "ai",
+      "summary": "Introducing Nano Banana 3 and a fresh new image experience in Gemini blog.google",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzBUWnZQV0JzZW8xT3l0MTVaNW9jU2pRU09oZWxVLTBoLTJobEVTZW5jXzRabHQwWmZ5WUJHWUFoU2NfcEY2QjZkb1VWZ0tvRk5IcHhacUdJS2tBbmJHMkg5S0RqOE5heGxTXy04a3RDRmJRT0Rlb2VocGVGWnVKX0l0S1lmR1JHOHhj?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T17:06:25+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing Nano Banana 3 and a fresh new image experience in Gemini - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_969f3c40c04ca7e249a5",
+      "title": "Nano Banana 3 brings precise creative control to your images - blog.google",
+      "category": "ai",
+      "summary": "Nano Banana 3 brings precise creative control to your images blog.google",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T17:02:37+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nano Banana 3 brings precise creative control to your images - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_834de9d82a9fdacd0f60",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "category": "tech",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T17:00:38+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9f39d03b80f5ffea4a05",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "category": "tech",
+      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9a612e24dbd268c346e4",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "category": "tech",
+      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T16:41:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_799d3c2c36c8873fc7f6",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "category": "tech",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T16:00:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品",
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7c8c772232684c84793c",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "category": "tech",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T16:00:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nori launches an AI agent to help families manage their everyday lives",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_877e6de90ea8f31887bd",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "category": "tech",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T15:47:40+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia keeps finding out about chip diversion from journalists",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5ac7ac7e2e1e9b6d30d8",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "category": "tech",
+      "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T15:41:08+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Roblox brings its AI game-creation tool Build to the US",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7ceea8d403c6809594d6",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "category": "tech",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T15:01:22+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b86fffa2800a41c5414d",
+      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "category": "tech",
+      "summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+      "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+      "source": "TechCrunch",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T14:56:14+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：TeamViewer urges immediate software update after new bug allows hackers to take control of users’ de",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ae752afa36bd80d7ed54",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "category": "ux",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "source": "Smashing Magazine",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T10:00:00+00:00",
+      "added": "2026-12-09",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "设计系统"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：How To Make Your Design System Documentation AI-Ready",
+      "priority": 4,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_85413650d7243af803bc",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -20045,7 +20566,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 17,
+  "newCount": 26,
   "sourcesChecked": 7,
-  "archivedDays": 49
+  "archivedDays": 50
 }
