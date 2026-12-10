@@ -1,6 +1,468 @@
 {
-  "updatedAt": "2026-12-09T08:24:38.210583+00:00",
+  "updatedAt": "2026-12-10T11:55:53.373495+00:00",
   "articles": [
+    {
+      "id": "rss_e15bb4830fcc8fa3929d",
+      "title": "These organizations are applying AI to climate and nature solutions - blog.google",
+      "category": "ai",
+      "summary": "These organizations are applying AI to climate and nature solutions blog.google",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmFkWWp0c3BpQktMNFpBUkFQc2R4QlZMcWVHVFNybDRhVTY3Q3JaSU5acFJRM0o2blVtUVBpdDJiMGdQU3hVWjNrbnFhMndmOEtxbS1hREJzN1M2SEpuZ3VSYndZdDkwZ19aM08tTVNzR0lPQTgyWUtqU1RLQ1ZpTDUwS3dxNkxGM2JZaWxlNENIOGVOc2Rlb1hVVWprSDFwYzNsdXA0TmZHRnl6WXRr?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T02:13:03+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：These organizations are applying AI to climate and nature solutions - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_87ff0ae004099c62e4a9",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "category": "tech",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T02:00:00+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6680e1eb754cd77e7d34",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "category": "tech",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T00:38:14+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia just issued a slew of new warnings about problems with its business",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_160916a35e7e6629981f",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "category": "tech",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T22:26:39+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Former product chief at X launches trust infrastructure startup called Foil",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3f79d266ab54da3fc12d",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "category": "tech",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T22:19:32+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f3b409ae5e27a9077f22",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "category": "tech",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T21:48:56+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_059ef21d0aca7c6e777d",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "category": "tech",
+      "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T21:43:58+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1a29e6ad26fbb142773c",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "category": "tech",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T21:17:22+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4e944d94f5832bc3867f",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "category": "tech",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T20:53:13+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_89cfcdac5092cacc5f91",
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "category": "tech",
+      "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T20:21:26+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：You might be able to get an iPhone Duo for the holidays after all",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cb62232e311fa0faf0fe",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "category": "tech",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T20:04:30+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI’s Jevons paradox may be losing steam",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_dd538f35d4db191433a5",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "category": "tech",
+      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T19:11:23+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_aefa08f806a69fa7a688",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "category": "tech",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T19:00:00+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Claude’s new explore page will let you find artifacts created by your colleagues",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6b857c452ffbd36b379d",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "category": "tech",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T17:50:19+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1b10e08a1e20a4513ba7",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "category": "tech",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T17:47:47+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7ba3201c59fc456c063d",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "category": "tech",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T17:00:00+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_042e551cef82cfc66639",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "category": "tech",
+      "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T16:44:28+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_0bc627a548be28995a73",
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+      "category": "tech",
+      "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
+      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T16:33:45+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building ri",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ccee8015621075e8b64b",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "category": "tech",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T16:30:00+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2ccc72fd76ce93726c65",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "category": "tech",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T15:25:26+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ed9734cd62e267c6ea0e",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "category": "tech",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d6092edffe69ef131291",
+      "title": "Bringing a Google quantum computer to MIT’s campus - blog.google",
+      "category": "ai",
+      "summary": "Bringing a Google quantum computer to MIT’s campus blog.google",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXgtazYyQkRKckVpZ0VRektWajAxMUs0akNGUEdmTjRWT2pKdWpSWTNQdVFteEJLXzF3TmVxRFN6WmI0RmpNS3d5ZURvbERoeTdKQjZreEhIdXNmUkpNOFZVblBXMG1tT2FDNEctZTRqRmNxYmNOUWhwNDQwdVVjMV9HUTM3VXN3bVN5SUUzUEFGTnJrS1Roc0ZPNy1VcEF4M2ZSMk9lcw?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T11:47:14+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Bringing a Google quantum computer to MIT’s campus - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b29333629d09283c3c4d",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "category": "ux",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "source": "Smashing Magazine",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T11:00:00+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "设计系统"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "priority": 4,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_e4b1db0a049dafed2ebe",
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -39,6 +501,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3e2692ba1eef3cf773aa",
+      "title": "ChatGPT for real estate - OpenAI",
+      "category": "ai",
+      "summary": "ChatGPT for real estate OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvQWQ3dF9qNWtsb1BIc2JxM2w4a2hRSXp1S1FyLVlpZlkyQnBwam9tQTdFOWdrN1RtYXJMcURhVW9GV2xkbjJheXh4a1g1WUdCay1zQ1RpcEpHaHc5SlFB?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T22:59:06+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：ChatGPT for real estate - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -102,6 +584,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_6b4b9ddc1e31de2d81b6",
+      "title": "Apple’s robot HomeView may launch next year - The Verge",
+      "category": "tech",
+      "summary": "Apple’s robot HomeView may launch next year The Verge",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJQmlaM2I3VWJNa2lsMUlWa0tac01mVGVPenFrMXlGbTVFUEFmVnhPaHRaeFMzZ3lvUkhvWFVZZWQ4bXFYUUZnREVDVHlFaUN2TjF5SUlwWTFMbTViV2ZMU3lMM09MMm9udHc?oc=5",
+      "source": "The Verge",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T21:25:51+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple’s robot HomeView may launch next year - The Verge",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_e05ce4f4bf1715c583a7",
       "title": "Making sense of Silicon Valley’s fears of broken web encryption",
       "category": "tech",
@@ -158,6 +660,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_44c807564eb9b96abe6b",
+      "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg.com",
+      "category": "tech",
+      "summary": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-08",
+      "publishedAt": "2026-12-08T20:12:46+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg.com",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -1301,6 +1823,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：India gives global startup investors a clearer tax playbook after Tiger Global setback",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b8beff5b452881681e1a",
+      "title": "Strategic Intelligence Analyst, Weapons and Violent Activities - OpenAI",
+      "category": "ai",
+      "summary": "Strategic Intelligence Analyst, Weapons and Violent Activities OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemRMOU9TdGt1SWRMRGh3dW80R2dIQzNiU1IyZDMza0dyNWtvX0VHYzJfTTFFelFDTi1lX0sxaEMwZG5SNWpIQ2hGbUh2bzZ5MEo0eTg2Mnc3aERzTWQ0M2I2cnlwZmNJd3Z0dmNhZmxVaERQTlNzVGFjLXBuRHhLTFM4Rmw5Y3VCSjdZR3VLX3FpWGwwZ0ROeXJSOXhQNWJzTF8wN3J3?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T20:28:08+00:00",
+      "added": "2026-12-10",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Strategic Intelligence Analyst, Weapons and Violent Activities - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -20566,7 +21108,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 26,
+  "newCount": 27,
   "sourcesChecked": 7,
-  "archivedDays": 50
+  "archivedDays": 51
 }
