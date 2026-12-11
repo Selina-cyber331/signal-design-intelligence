@@ -1,6 +1,508 @@
 {
-  "updatedAt": "2026-12-10T11:55:53.373495+00:00",
+  "updatedAt": "2026-12-11T12:41:08.671958+00:00",
   "articles": [
+    {
+      "id": "rss_968df0219a882dd6e219",
+      "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "ChatGPT Ads overview for advertisers | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmdyUUlKdlc4TXNpenpFLUpEMEJ5cGdRcWU2NnhWTTNIM2RYOGVNNnQ5cDl0bXhvQ0t0cDVhQ3hSWWN1VVNsMEY1WGxNYjNjeW5tQnh4Y2NYYnZDZUdvYncwMHRRSDkxeld0Q19ySExxU1pTTl9RRzhGVENaVHlnUjRybGIxTm52?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T09:40:32+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4c3f723def4cf79c00d5",
+      "title": "ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYVdTb2Rpb0JjSUowMzhZbFN0cHUwZm41bzVvMVJFNks1M1N2MlBFRU51d0pSX0tmOWRPR0NVdWVZT3RYT2xMTUFkMEJXVzJJTGM3eUFzUF9ma2VSWnFIUFRsdmZpcGN3N21jYVZMRUowNEp0VVFYTFJ3NEVnaC1pUVdDWS1aLXlsWS1OU2dHNkpUZUVSbDRiaWhEeE5SUQ?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:48:34+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI Agent",
+        "企业落地"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_da0c6d2d6e875516714d",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "category": "tech",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T07:41:20+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8f182fa0ce90ce9544cb",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "category": "tech",
+      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "source": "TechCrunch",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T06:13:00+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_26668eed4e5c1bb97b1a",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "category": "tech",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "source": "TechCrunch",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:55:42+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia’s stock gives back its Huang bump entirely",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_39b273860c0afb44da91",
+      "title": "Feedback on moving \"Copy design\" into Edit Mode in Figma Make - Figma Forum",
+      "category": "figma",
+      "summary": "Feedback on moving \"Copy design\" into Edit Mode in Figma Make Figma Forum",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOERpNnJma21LTUhmT25BYjlBc3BvTGtDNWFNUEVUS3U1QkRnMHROVGNSY2dyVHVXQjhEaF8wQ1Z0dFB2YUIyQW9kMGtpR09faEpmdjE2YjFyMTlFVVJYcDUzUk1VT2ZOSUlianVOc3pYa3U5d1loQzhxY2M2a0lQMGpTVjlWejZQaXpsa2s4TGFBMU1OeGFOS1Y3RmU0eGoxSk1UY2Q5YmFlaGhS?oc=5",
+      "source": "Figma Forum",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T00:44:11+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "原型与AI协同"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Feedback on moving \"Copy design\" into Edit Mode in Figma Make - Figma Forum",
+      "priority": 4,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_30632911397f41339b46",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "category": "tech",
+      "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T23:08:36+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：It shouldn’t be this easy to launch an online smear campaign",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_323702f4d270cc3dbaff",
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "category": "tech",
+      "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T22:56:36+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b5539d002fbd0c99214b",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "category": "tech",
+      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T22:26:15+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d89da3c19836ad17606e",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "category": "tech",
+      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T21:58:08+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_df47be3c47d826a08eea",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "category": "tech",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T21:20:03+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_370b44978afd05a6fc11",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "category": "tech",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T21:14:59+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google engineer resigns over ‘reckless pace of AI development’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ec6d9b6eef388174db75",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "category": "tech",
+      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T21:09:57+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e47bcc48cc37948e6d29",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "category": "tech",
+      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T21:09:39+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2614511b18ae402266f1",
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "category": "tech",
+      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T19:18:10+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Allstate’s website is down again, while agents complain of continued outages",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_942dd1b3cc4a3da84550",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "category": "tech",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T18:49:39+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Gemini in Chrome can now automatically apply saved AI skills",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_0c15b9a9f22495ac2f3e",
+      "title": "Accurate, robust transcription for real-world audio - blog.google",
+      "category": "ai",
+      "summary": "Accurate, robust transcription for real-world audio blog.google",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSi1XdERaeC15cDhCMFVJUUtnYkQyR044SVhHMUNlb05wQlJVUC1USkczLUljVmhkZGZzMTdiLWR3eHFfQ2FkcmhieWc5cUcweHBtVTNYOHRoTE40TFM5Sk1kSWpPbW9wcnJzdkpHSHlJWTk1c1d2X0NNTGVNaE92akJkSmo1NURsYUltNUkyNFRCSUE3VVJN?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T17:12:31+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Accurate, robust transcription for real-world audio - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_dff6b340ac917ad5f790",
+      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "category": "tech",
+      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
+      "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T17:00:00+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google updates its shopping protocol to let users buy directly from YouTube ads",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9b3f45b66eb79f70bff0",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "category": "tech",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T16:39:55+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Instinct brings its AI agent to Google Messages with RCS support",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e0da198f04cd50581039",
+      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+      "category": "tech",
+      "summary": "Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+      "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meta adds paid plan to Edits with more storage and higher AI limits",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1bcddf6d22317c9f2a02",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "category": "tech",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T16:00:00+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4e8befc761693268372e",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "category": "tech",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T15:20:13+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_275f6d9377d4a5806481",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "category": "tech",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T14:58:02+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a729599869c071953a08",
+      "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames - blog.google",
+      "category": "ai",
+      "summary": "Intelligent eyewear is here: 10 ways to get the most out of your frames blog.google",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNandPaDBiWVVGNi1CRnN5U0NySjloU0VIYlQySVF4MlRLYmRMV2tBYXBCVFN6X3ZuMExpWFhyT0h0eFJDUlNvTThuR0ZEMU9PQW5vWDRwODFiRkp6aTF6Y2c4eUhvS3U0dkNyVTJwSHJGX3lVSXhoRWRybnJ0QXhKbmRVZjk4YnJ1YnFDcnFoRVB6UFJQWHc?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T14:14:53+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Intelligent eyewear is here: 10 ways to get the most out of your frames - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9df1b2dd955d56c3d351",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "category": "tech",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_e15bb4830fcc8fa3929d",
       "title": "These organizations are applying AI to climate and nature solutions - blog.google",
@@ -2624,6 +3126,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4a5dae067625b5e2507f",
+      "title": "Use the Figma MCP server with Figma for Government - Figma Learn",
+      "category": "figma",
+      "summary": "Use the Figma MCP server with Figma for Government Figma Learn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC02QUJsa2Q4YU5qSi1TSXRRbENBZUNLV0dXX0ZrRjZXYkxtZ082cExDMGFGbFpPa0UyclJqcURQNkg0ZEZDb2tab0t1Q1U2a1FpeXA2cTZySXBVTEJQRFhmVHpqY1Q5VnYwcFJpUm5LQU5TaUpDTmJtZVJOVnhYY2VDZUxIdTA3b2ppZDcxVWc4dXUzRlNIWUxsRjhfMUhlcjZ4elprVEl1Zw?oc=5",
+      "source": "Figma Learn",
+      "date": "2026-12-03",
+      "publishedAt": "2026-12-03T05:49:32+00:00",
+      "added": "2026-12-11",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Use the Figma MCP server with Figma for Government - Figma Learn",
+      "priority": 3,
       "analysisType": "规则初筛"
     },
     {
@@ -21108,7 +21630,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 27,
+  "newCount": 26,
   "sourcesChecked": 7,
-  "archivedDays": 51
+  "archivedDays": 52
 }
