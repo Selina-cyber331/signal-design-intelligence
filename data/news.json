@@ -1,6 +1,146 @@
 {
-  "updatedAt": "2026-12-12T12:51:21.109980+00:00",
+  "updatedAt": "2026-12-13T10:40:41.448728+00:00",
   "articles": [
+    {
+      "id": "rss_d6b36ac8ea6e7b2c006a",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "category": "tech",
+      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "source": "TechCrunch",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T22:10:44+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_874b0ec67f3f7b240b56",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "category": "tech",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T20:50:56+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google may have paused its work with data labeling startup Mercor",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_81463b18929ecbdb73ed",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "category": "tech",
+      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "source": "TechCrunch",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T18:06:17+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c697ac93742927087092",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "category": "tech",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T18:00:00+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ca9c94592af6a5dd3983",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "category": "tech",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T17:27:55+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI reportedly sees major revenue slowdown",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3f728ea78dfd8aa4eae5",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "category": "tech",
+      "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "source": "TechCrunch",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T16:12:00+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_26df6733f569268978dd",
+      "title": "Apple May Launch iPhone 19 Pro and iPhone 20 in 2027 - BeritaJejaring.co.id",
+      "category": "tech",
+      "summary": "Apple May Launch iPhone 19 Pro and iPhone 20 in 2027 BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SVUktbmx4WGZ0N29WTnJmd2ZfQjAzV0kwZ0hPUnBLS3k3MjdydDFQeGlXcFY5aGRqYzBtQS04MkdUNnVEZmZiQ3oxX0pEOUx4M29RYjZHZE80empJcEtrbF90c1YtLTRxZ0RJQWN3?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T15:38:29+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple May Launch iPhone 19 Pro and iPhone 20 in 2027 - BeritaJejaring.co.id",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_f69cfbc2ac6d2a92f334",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -22,6 +162,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_0af6f25c53dd76592cbe",
+      "title": "GPT-6.3 Astra System Card - OpenAI",
+      "category": "ai",
+      "summary": "GPT-6.3 Astra System Card OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T22:34:45+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：GPT-6.3 Astra System Card - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_48b338ecbd7df2cefa17",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "category": "tech",
@@ -39,6 +199,86 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cb0a0db68dbbb5a02b14",
+      "title": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1RrbWFrQVFYdkczMmlwOS1WSkx1X1Q5UFNXXzRDTV9NdktVaWN1eTVkZnQwZExBWkpWektoSHJkc0lSVmpRUDFlOHV4QXhjUWNJSGdZUEplazN3SG9TU2Rzd3Y0M3FzN3NRVU4tYlZfQkVod2VtWGFnaFBLOWpzdnZvb1NYOS1tUGJTYjVWQUI?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T20:00:53+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Uploading files, audio, and videos to ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_59129c22428bc2152b6e",
+      "title": "GPT-6.3 Astra Model - OpenAI Developers",
+      "category": "ai",
+      "summary": "GPT-6.3 Astra Model OpenAI Developers",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOXzBsVk9RODQ3RGlzeDEzR3dQaXJlVC11Q21ydEluOHFoRXh4Y2FMYkQ4NGFnNkk4VktVQjlJTGMyRXFRRExhNk9KaUhsNmlieEY2MkJ5alV6dVV0LXYxR1doNEN6LUIyRU1V?oc=5",
+      "source": "OpenAI Developers",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T19:15:58+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "模型能力"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：GPT-6.3 Astra Model - OpenAI Developers",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_23dbdc509f3290f0bc27",
+      "title": "Choosing a model in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "Choosing a model in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoRFZncmgzUUNuQlo2eGx1RjlBWG9vTFNyYXczejV1VXdKbEFPVXd1YkhmM3R1djdsN094SmJocFk3SURZR2ZPN3IyY2NIYWFIcXhLcDdWdGUtUU9INU9zakxTWVE3eXdDWFJwSzExLXFIQjdZTG5CcVdiaGM?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T19:12:34+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "模型能力"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Choosing a model in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1e03fdcafdc08152a842",
+      "title": "Introducing GPT‑6.3 Astra - OpenAI",
+      "category": "ai",
+      "summary": "Introducing GPT‑6.3 Astra OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T19:02:32+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing GPT‑6.3 Astra - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -79,6 +319,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Threads gets its own version of Instagram’s ‘Close Friends’",
       "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_20e97f0ef9ef9b3f96d1",
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences - Smashing Magazine",
+      "category": "ux",
+      "summary": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences Smashing Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMEZaeThIZ2Zkd1RqMm96S1FONHViLWhNQWhRdzFFQWtBRUZSOGFZQzFCVmdNVzVFY3ZzNlh0Q2VsNFZWOGNSb1lfMlh5bjNZb1hsVHM5SFQteDUxbHh2ZGxQcXpZMC03b05ZTkxHTTZCNE5IQWc4VTd1cHVYWHVKM1JiUWxHejVNeUlLVFBHY3NMLVJTNEE?oc=5",
+      "source": "Smashing Magazine",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T17:20:19+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "UX方法"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences - Smashing Magazine",
+      "priority": 3,
       "analysisType": "规则初筛"
     },
     {
@@ -142,6 +402,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_df03e4240cf12bb0d0f0",
+      "title": "Inside Anthropic \\ Episode 1 - Anthropic",
+      "category": "ai",
+      "summary": "Inside Anthropic \\ Episode 1 Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T14:04:16+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Inside Anthropic \\ Episode 1 - Anthropic",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_968df0219a882dd6e219",
       "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center",
       "category": "ai",
@@ -179,6 +459,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：ChatGPT Workspace Agents for Enterprise and Business | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_00fe1fcbd41abe7d6d0b",
+      "title": "Apple May Launch Four iPhone Pro Models in 2027 With Different Screen Designs - Mashable India",
+      "category": "tech",
+      "summary": "Apple May Launch Four iPhone Pro Models in 2027 With Different Screen Designs Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNallOZzhVeU1lV0dNV2hUUzB1aHpOblZmNmZoRXpMejVfdGdqTmFDMEhHSi1mdWF0cXNtakR1aTBrYkR3dWdVelFlSlRjbFBmZTZ2VjBJY2c5TDhicldrQXlyOEVrNUwwWUVoY29fTEdOa3BtUXllbm5QU2RXLUpydTFyYVlJWmJxVUtzM0xlbzNnU0NLQ2Z4Z1ZCQVlnZlNkdXFVSm5MejhfLW85eFRJdm5jaw?oc=5",
+      "source": "Mashable India",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T08:35:54+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple May Launch Four iPhone Pro Models in 2027 With Different Screen Designs - Mashable India",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -523,6 +823,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_cb51fc497efaed78f959",
+      "title": "Your thoughts on AI - Anthropic",
+      "category": "ai",
+      "summary": "Your thoughts on AI Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zcEVCd3A2VHotQ09QcnVJa0lsM2JDQ1pOWXlJb285RkN1ZW1pZkFvbGt6cFpmMEg5VG1adjZkWUl6NVQwUG9oM2ZKRkVHX24wOE1UV3VRSTJIY2tzdVQzbGFB?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T17:05:46+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Your thoughts on AI - Anthropic",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_dff6b340ac917ad5f790",
       "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
       "category": "tech",
@@ -680,6 +1000,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_009f49218a9eb918150a",
+      "title": "Gentle Monster unveils 'Intelligent Eyewear' collection featuring Google Gemini AI - Fashion United",
+      "category": "tech",
+      "summary": "Gentle Monster unveils 'Intelligent Eyewear' collection featuring Google Gemini AI Fashion United",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMXZ1a3kzcVFXbzh6NzlGcUhlZkw0U2lWY25femRrbE56ZDRWSGFxaXFzYnN5VmZhZzNZWGRhYkJIRWNKckVEV1E1TlZ5YTM5VWxBOHV4clo2V0U2a2wxaTlyZXVvMWhGczBvQ3lOdFBfb0tWdFpwQXhhNGpCWHlVYkxtYThGN0NlcndRSjBKVTktdGVDS2N5aXFNRkNZcmxvNGVVVHBmbEpmOElDdVFJaUJJVTlJczRjdjBsUmdQczJYeUZWdGJVUnRjbF8?oc=5",
+      "source": "Fashion United",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T12:06:48+00:00",
+      "added": "2026-12-13",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Gentle Monster unveils 'Intelligent Eyewear' collection featuring Google Gemini AI - Fashion United",
       "priority": 1,
       "analysisType": "规则初筛"
     },
@@ -21810,7 +22150,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 9,
+  "newCount": 17,
   "sourcesChecked": 7,
-  "archivedDays": 53
+  "archivedDays": 54
 }
