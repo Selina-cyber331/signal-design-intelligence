@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-13T10:40:41.448728+00:00",
+  "updatedAt": "2026-12-14T11:25:00.877846+00:00",
   "articles": [
+    {
+      "id": "rss_befa341d1adae583d87b",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "category": "tech",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T21:51:05+00:00",
+      "added": "2026-12-14",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：In 2027, Apple could launch smart glasses and so many iPhones",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_0b0568ce39bc816ae864",
+      "title": "Claude users’ biggest request is AI safety",
+      "category": "tech",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T19:33:17+00:00",
+      "added": "2026-12-14",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Claude users’ biggest request is AI safety",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e6e50d66eebd3d32007b",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "category": "tech",
+      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "source": "TechCrunch",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T18:46:34+00:00",
+      "added": "2026-12-14",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8e66744e768508f5d2a5",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "category": "tech",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "source": "TechCrunch",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T17:05:00+00:00",
+      "added": "2026-12-14",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3740835ab466faba8bf6",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "category": "tech",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T16:00:00+00:00",
+      "added": "2026-12-14",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：There’s more to the AI viking slop that’s circulating the internet",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_67fd6a42572024716de0",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "category": "tech",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T15:00:00+00:00",
+      "added": "2026-12-14",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_d6b36ac8ea6e7b2c006a",
       "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
@@ -800,6 +920,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Gemini in Chrome can now automatically apply saved AI skills",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ca54ebf07ca84ebd8f15",
+      "title": "Community Engagement Program Manager, Data Centers - OpenAI",
+      "category": "ai",
+      "summary": "Community Engagement Program Manager, Data Centers OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzNIYkpOQXhpOUhWWlluUXhoT3Y4YmNwdUFSTk1SQVdOZ3M4bDFsdWh6RFcyajV1VDNnTmlzS0R2QUVaNE5SWHJaRktPYzBtSFNWV2xHd1lSYUlITXhVV0JJcEpqTFIzbnREYVZpemlFT1NDQ0c3VUhQam5UZ3BKMy1YU0NQTlA4NGpEaDZ1R20?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-10",
+      "publishedAt": "2026-12-10T18:17:06+00:00",
+      "added": "2026-12-14",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Community Engagement Program Manager, Data Centers - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -22150,7 +22290,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 17,
+  "newCount": 7,
   "sourcesChecked": 7,
-  "archivedDays": 54
+  "archivedDays": 55
 }
