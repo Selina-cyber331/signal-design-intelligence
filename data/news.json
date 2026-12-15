@@ -1,6 +1,546 @@
 {
-  "updatedAt": "2026-12-14T11:25:00.877846+00:00",
+  "updatedAt": "2026-12-15T17:28:14.625333+00:00",
   "articles": [
+    {
+      "id": "rss_1fdc776cfb9f277375c8",
+      "title": "Tesla gets green light to sell its assisted driving software across the EU",
+      "category": "tech",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T17:25:56+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla gets green light to sell its assisted driving software across the EU",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2a1860a7f5649070a0e4",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "category": "tech",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T16:50:53+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f2735df39a619cdc11a0",
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "category": "tech",
+      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T16:07:47+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_80fe2d5c2755dea238b3",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "category": "tech",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T15:11:14+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia reportedly pauses AI chip shipments to China",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3c74b5c7438a1ff67dce",
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "category": "tech",
+      "summary": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.",
+      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T15:02:42+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_35fe0b57998763391734",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "category": "tech",
+      "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:28:43+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：MetLife confirms data breach after November cyberattack",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f3ad3f431c8c8f071d88",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "category": "tech",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:00:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ec7d13c4c468170f6dfd",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "category": "tech",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T12:41:58+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6d0ba919748881de8215",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "category": "tech",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T12:24:20+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Claude now lets you create widgets on iOS and Android",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_78c3e51fb094bc350279",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "category": "tech",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T12:00:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9346b0f3d3431a439ced",
+      "title": "Apple Plans Biggest-Ever iPhone Launch in 2027 - Brandsynario",
+      "category": "tech",
+      "summary": "Apple Plans Biggest-Ever iPhone Launch in 2027 Brandsynario",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43QUZUb2QyblBiY2w0ZzV1ZzRyaWJTTXI0RTlEWXhuN1lHaW9tMTA5ZWZXRG5sZXd1QTFvS0JaazBleTVsbGdrSE9YNjBsNFQ5X3FVbEljdEJsTmJqV1Ffdkc5SExYbEtDM0N2OW1hQzNEUFU?oc=5",
+      "source": "Brandsynario",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T11:57:22+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple Plans Biggest-Ever iPhone Launch in 2027 - Brandsynario",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8617ec93484d7f73cbab",
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "category": "tech",
+      "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T11:00:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_72b4d49dfe3bcbefc228",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "category": "ux",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "source": "Smashing Magazine",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T10:00:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "UX方法"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：Debugging Mobile Applications On Real Devices",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_573d3ec53d182ddc5a8a",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "category": "tech",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T01:06:42+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_21e3a3a60bc35db92f43",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "category": "tech",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T00:46:47+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d85f63eb9edb4ea37ed4",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "category": "tech",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "TechCrunch",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T23:13:28+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_57fcd8a1925ccadc94f6",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "category": "tech",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T20:41:52+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Perplexity raises at $35B valuation with participation from Nvidia",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a4d8b5ba1229d6d8903d",
+      "title": "Meet Skydive - OpenAI",
+      "category": "ai",
+      "summary": "Meet Skydive OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T20:21:50+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meet Skydive - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7c7158a8ab17dcef7769",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "category": "tech",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:38:11+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9fd47b0a634a36e7aace",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "category": "tech",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:32:28+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2b7ad74f23115fab81d2",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "category": "tech",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:20:57+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d007dda2feec14ca4585",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "category": "tech",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:13:47+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_536421eaf2f696afcebd",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex - OpenAI",
+      "category": "ai",
+      "summary": "At CodeRabbit, a designer turns ideas into software with Codex OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMXo2NERCWlh6ZG51Rk9vV0hNYW41UjgzbDJpTlRQM2MwRC1GbXd6Wm5nSFlYaGtYTVBlT0RFelNHRGlnSjB3aHg0NDQwTGsxczBRaDlVdmJTZ3RlTkFPdGhZRmdYaUFQVWZfZENnYkg0NVZaMVRnV3ktX0FRZ1IwTWM4WnFMZ2M?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T18:28:12+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：At CodeRabbit, a designer turns ideas into software with Codex - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a3a30f866011258f3182",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "category": "tech",
+      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "source": "TechCrunch",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T18:17:53+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Disney+ will soon include TikTok videos from fans and creators",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4a1a768bcf7a4a9f4ec6",
+      "title": "ChatGPT for work - OpenAI",
+      "category": "ai",
+      "summary": "ChatGPT for work OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMR095a1hGeWFwUUVKLUxIbnZzM2V1UTZLaTUwRUg5aUlrNVBCRWFGRTZ5OV9VTDdtcjItdDlBRGVfU1lhUzI0M2FwRFc?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T18:11:48+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：ChatGPT for work - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_494ec0ed73cfa9fae877",
+      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+      "category": "ai",
+      "summary": "Meet the new Gemini agent, built to stay steps ahead blog.google",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T17:04:09+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI Agent"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meet the new Gemini agent, built to stay steps ahead - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e7fb44cc35ac3fdab7ba",
+      "title": "Apple to Launch Multiple iPhones and Smart Glasses in 2027 - Udaipur Kiran",
+      "category": "tech",
+      "summary": "Apple to Launch Multiple iPhones and Smart Glasses in 2027 Udaipur Kiran",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjVEVHJXazFaUi01XzRpU3ZZQ1VzSC1lcTR5eWNCRlk1Y0ZGLXBIWVhFYmZvb1B6cjBxaTFyVjlnUnFpa0dJZEhfMnp6ajlwTjZSNi01U0tlQ0dmdmFkNzhXaHNxd0YweWZqcDRBdU1mdmRlMFAtXzk3SWhMdXUwWVI0MGRfQ0hyaUhNaw?oc=5",
+      "source": "Udaipur Kiran",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T14:37:46+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple to Launch Multiple iPhones and Smart Glasses in 2027 - Udaipur Kiran",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_befa341d1adae583d87b",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -279,6 +819,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c7528682714d72365ba2",
+      "title": "Engineering Manager, People Innovation Labs - OpenAI",
+      "category": "ai",
+      "summary": "Engineering Manager, People Innovation Labs OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW5aaU9QN1FkaHZtS0RNcGtFbkQ0T2I4cW9ncTB3NHpndjVrWXBILUV1Q0QyaTNidE5tRmZEZFBpU25IcDFtR0tPRWttSlFSZTdEZk9Pak5LVFctYUliRm5SWGtTZFNDZUc1bVlsTkM3amhGVW93aEhhS045ZnU2VGN0cWV0WUtyWE5SLQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T22:42:15+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Engineering Manager, People Innovation Labs - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -2545,6 +3105,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f41d5f3793a05454726f",
+      "title": "Terms of Service - Figma",
+      "category": "figma",
+      "summary": "Terms of Service Figma",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DTGhBeG1Lc1BLakJLM2hKel85ejl5eUx3YlVzMDgtcGNyTC03SDZDajZQSUxRc2k0N1Q0cnlQcVlFVzFfSU9j?oc=5",
+      "source": "Figma",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-07T08:00:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Terms of Service - Figma",
+      "priority": 3,
       "analysisType": "规则初筛"
     },
     {
@@ -22290,7 +22870,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 7,
+  "newCount": 29,
   "sourcesChecked": 7,
-  "archivedDays": 55
+  "archivedDays": 56
 }
