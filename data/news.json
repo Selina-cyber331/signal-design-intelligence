@@ -1,6 +1,347 @@
 {
-  "updatedAt": "2026-12-15T17:28:14.625333+00:00",
+  "updatedAt": "2026-12-16T10:29:55.650072+00:00",
   "articles": [
+    {
+      "id": "rss_49a7749cd69222fee93a",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "category": "tech",
+      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T06:45:18+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_48a1ff9fdf2dab73bf85",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "category": "tech",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:42:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f2d684362df56d4ac155",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "category": "tech",
+      "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:30:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_62c473bc706e4878a957",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "category": "tech",
+      "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:28:40+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_57383e1d12300fd11be3",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "category": "tech",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T23:48:41+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9549205171c67a166104",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "category": "tech",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T23:35:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_347b3e548afafc18a9a6",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "category": "tech",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T21:34:10+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品",
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia is latest to challenge Jev with its first open weight decision model",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e26a49d34957212b6701",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "category": "tech",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T20:49:47+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：A new kind of cyberattack is targeting coding agents",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9e0bc49884ce603eff9b",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "category": "tech",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T20:28:45+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Will a cuter robot get physical AI into homes faster?",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d6df81ab18d5b0fac1c0",
+      "title": "Figma Sites beta coming to a close - Figma",
+      "category": "figma",
+      "summary": "Figma Sites beta coming to a close Figma",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVBZeEZpTVd2NXRZMkNTZko2NUJlWXJ1UzVYOVdCQnBGUnpYdkpEdEhhVzFLeVdxM2Z1ZVR4WFYxTlZUX2lkaFFWempCMWh3bmV1X0hHTkpmdGZ4QnVwNFhLMWUwX0hhWjlMMnpHVlRtSks4OS1lNHhFNmhCdFRHQ2ozSkoxUmM5bFpzWmFkeklZOXc1?oc=5",
+      "source": "Figma",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T20:28:38+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Figma Sites beta coming to a close - Figma",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cc7a5c55aba0cc51bea0",
+      "title": "AI agents are running into a busywork problem",
+      "category": "tech",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T19:48:51+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI agents are running into a busywork problem",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_bf631ba4cd00217cfe5b",
+      "title": "9 Updates That Change How You Work With the Figma Agent - Figma",
+      "category": "figma",
+      "summary": "9 Updates That Change How You Work With the Figma Agent Figma",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xTms1ampDWUVaR2drMm1kVUJZb09yS3RBa0hxdnhNN05EOV84dUtwV3VrdlpPek5GWUN2a1FUM1VMNmctOGl5S3Jwb3lhbnFXTlB4LU9RSW5icjhqLXc?oc=5",
+      "source": "Figma",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T19:09:34+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：9 Updates That Change How You Work With the Figma Agent - Figma",
+      "priority": 4,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3992670b2fd0950f5fd1",
+      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "category": "tech",
+      "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:55:14+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c63087b87112271fb1c4",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "category": "tech",
+      "summary": "The fund will value Stripe at $159 billion.",
+      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "source": "TechCrunch",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:44:04+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_57bd6e317266bef3b4a6",
+      "title": "Lyria 4: Evolving music generation into co-production - blog.google",
+      "category": "ai",
+      "summary": "Lyria 4: Evolving music generation into co-production blog.google",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:04:40+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Lyria 4: Evolving music generation into co-production - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_31c39a70943b7b7645b0",
+      "title": "Introducing Lyria 4 in Google Flow Music - blog.google",
+      "category": "ai",
+      "summary": "Introducing Lyria 4 in Google Flow Music blog.google",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZEVMN2Y1SWNFcTBKVm5nQlNrVk1jc09TYndZRTFxWllfUnhRYTljRjkwMS1MN25iMWV0X1UyTnlmVFVXcjl2WWVDaEVYSUR0YXNEUEwwNS1IREFvd05OYjVrbnJzTl9XczdBRVhpOWJPR3hiQWxQaDBSTUV5ODRwNTVpalBHZVpjTjZMaTFFUVJSRl9Z?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:03:23+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing Lyria 4 in Google Flow Music - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_98ce32279b7abf5d1476",
+      "title": "How Gemini 4 is helping scientists accelerate their research - blog.google",
+      "category": "ai",
+      "summary": "How Gemini 4 is helping scientists accelerate their research blog.google",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T17:35:52+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：How Gemini 4 is helping scientists accelerate their research - blog.google",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_1fdc776cfb9f277375c8",
       "title": "Tesla gets green light to sell its assisted driving software across the EU",
@@ -122,6 +463,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_6f83fa36cc3dbbef332c",
+      "title": "AI use is accelerating. So is the gap between companies. - OpenAI",
+      "category": "ai",
+      "summary": "AI use is accelerating. So is the gap between companies. OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:03:53+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI use is accelerating. So is the gap between companies. - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_f3ad3f431c8c8f071d88",
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "category": "tech",
@@ -239,6 +600,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Shine Fusion raises over $300M for its unorthodox path to fusion power",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_dcf07c5bdbcb9b601192",
+      "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
+      "category": "ai",
+      "summary": "Anthropic Economic Index report: Undercurrents Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T10:12:09+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic Economic Index report: Undercurrents - Anthropic",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -1784,6 +2165,27 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_9ac22e000d899f69f6bd",
+      "title": "Try your Google AI Ultra plan in eligible coding agents - blog.google",
+      "category": "ai",
+      "summary": "Try your Google AI Ultra plan in eligible coding agents blog.google",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTYyNWlPQVR6ZTV6TmJVb3JnclJqb3dpR2c5ZjdTSm9fck1iNExYd01GT0YtVGNoWjhIMkxyaWw3RVpuWG5QVzhWX0hIN2NJTGVhc2J4VC1nMjdseUd3bkt4SlRGQklsOXlnVWFjVnZTRGZrTmxlaTFBVDF3R2FaUXprMFJKc0g1WUxBUldENU1BcG9uUVVaNFdiZGo4UFpWYWtqZ1BCZDE?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T22:39:15+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI Agent",
+        "AI编程"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Try your Google AI Ultra plan in eligible coding agents - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_160916a35e7e6629981f",
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "category": "tech",
@@ -2142,6 +2544,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6d7a76e2c3d4aaa0ca52",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work - TechCrunch",
+      "category": "tech",
+      "summary": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlAtY19TdmplLW1CU3ZhYXpta2Q2RmNRZ2dOTW9pRDg4VGozb0tHWTB0c29DRXBFd3dlQlBIYUJPUGlqWGVGcWVKY1g2NzdiYV9sODVYOUxJeDBybmNsYVpBYm1rTjd6TU9WeE50aC1BekZKWTBfZGxNU29ULUVHMUFjOGNOb1pLYS16cWJmZVh1Q0psNlJIaGtLQlpmVElvOHVCSHVTd19uMUZMMlNVZW9VRDJxYTUxZW9UXzA0RTQ5NVYy?oc=5",
+      "source": "TechCrunch",
+      "date": "2026-12-09",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "added": "2026-12-16",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work - TechC",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -22870,7 +23292,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 29,
+  "newCount": 21,
   "sourcesChecked": 7,
   "archivedDays": 56
 }
