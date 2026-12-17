@@ -1,6 +1,390 @@
 {
-  "updatedAt": "2026-12-16T10:29:55.650072+00:00",
+  "updatedAt": "2026-12-17T03:48:25.003085+00:00",
   "articles": [
+    {
+      "id": "rss_b59656f5e99bd83b8be0",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "category": "tech",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T01:25:21+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品",
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b46fa001b26a61123904",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "category": "tech",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T01:09:22+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1a206fa8fcdcb5e54739",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "category": "tech",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T00:21:58+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_342fb2badab1f6f8746d",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "category": "tech",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T22:40:04+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_54228b91b157c7b2a8c1",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "category": "tech",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T22:30:49+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla kicks off regulatory push to bring robotaxi service to California",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_fb21b3e6c52714bbc230",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "category": "tech",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T22:01:11+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google launches Titanium, its first dedicated frontier cyber model",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_72bcef53a3c7f3d35ff7",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "category": "tech",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T21:51:20+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6ff0651a8d083246394c",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "category": "tech",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T20:48:54+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：State AGs say they don’t need new laws to rein in frontier AI",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ebddd977ba32b678cd97",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "category": "tech",
+      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T20:40:08+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：UC Berkeley professor launches platform to help academics protect and publish their work in the AI a",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_44524cb6939595be08a5",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "category": "tech",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T20:38:07+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Muse arrives on Meta AI glasses in the US",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2a99f0cfd1d16ac0e8fd",
+      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "category": "tech",
+      "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T20:22:00+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d4485327ad1021e44332",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "category": "tech",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T19:13:34+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_93e0571934cdb1caa925",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "category": "tech",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T18:00:00+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9f57b9f2a26441c6bee2",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "category": "tech",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:39:53+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google will let schools switch off AI in Search after $1B FTC settlement",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_002327f2e22fd3cd8054",
+      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "category": "tech",
+      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
+      "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T17:17:57+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a95b8318f5294fc73adb",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "category": "tech",
+      "summary": "That can fund a lot of nuclear weapons.",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T16:03:47+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_adb876f0f9bb3e14475a",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "category": "tech",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T15:54:58+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "平台生态",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d29d48bef86de603f95d",
+      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "category": "tech",
+      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T15:43:42+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_bc3e5640b704c67d2a16",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "category": "tech",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "TechCrunch",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T15:34:04+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_49a7749cd69222fee93a",
       "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
@@ -118,6 +502,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f1cd996333caad04ddf2",
+      "title": "Gemini Decision 2: A frontier decision model - blog.google",
+      "category": "ai",
+      "summary": "Gemini Decision 2: A frontier decision model blog.google",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T21:51:41+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "模型能力"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Gemini Decision 2: A frontier decision model - blog.google",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -280,6 +684,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_0e9f02ab189c83e490b6",
+      "title": "A more helpful creative agent in Google Flow - blog.google",
+      "category": "ai",
+      "summary": "A more helpful creative agent in Google Flow blog.google",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajNQMUV2VDlXNkxMMnhsMm5LQ3ZFSGxiRlNTeTlDQ2tpSE50Y1BoRGZDMzkzSUdzaG9XbHB1UWdXeURfeHVtMFhUMkF1bWZoTlhBZkk2VVpyalVMMVdYY2NGdGdaMGhoc3RUeE5BbkdtajRtNXVYNFZEZkpSMV9NOUVFV0RaYkd6aTZKaWMxTXkyYWhLUE43OUdDM2Q?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T18:21:47+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI Agent"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：A more helpful creative agent in Google Flow - blog.google",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -643,6 +1067,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_0cc2f4ffbaf9f830119b",
+      "title": "Evidence from scaling agents at Anthropic - Anthropic",
+      "category": "ai",
+      "summary": "Evidence from scaling agents at Anthropic Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T07:59:43+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI Agent"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Evidence from scaling agents at Anthropic - Anthropic",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_573d3ec53d182ddc5a8a",
       "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
       "category": "tech",
@@ -899,6 +1343,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：Meet the new Gemini agent, built to stay steps ahead - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_917f7549665f583a8792",
+      "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg",
+      "category": "tech",
+      "summary": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "added": "2026-12-17",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -23292,7 +23756,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 21,
+  "newCount": 23,
   "sourcesChecked": 7,
-  "archivedDays": 56
+  "archivedDays": 57
 }
