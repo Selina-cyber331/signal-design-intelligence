@@ -1,6 +1,486 @@
 {
-  "updatedAt": "2026-12-17T03:48:25.003085+00:00",
+  "updatedAt": "2026-12-18T03:02:44.944907+00:00",
   "articles": [
+    {
+      "id": "rss_eb7deedfa275d428bdb0",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "category": "tech",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T01:32:25+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Thinking Machines launches its real-time AI model in limited preview, about seven months after first",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_39f3d1e8627b4afd26bf",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "category": "tech",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T01:02:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4c6df4880cccb6af92b6",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "category": "tech",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T22:55:45+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1bde2121b1f83c80509a",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "category": "tech",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T22:16:36+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_491200555cded9ea8a43",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "category": "tech",
+      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T21:03:48+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4d1fd44a1a96f7262044",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "category": "tech",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T20:58:38+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Mercor acknowledges customers paused projects after security incident",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_627981acf3697183b8b4",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "category": "tech",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T20:52:29+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6465f78c0ed949557a6a",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "category": "tech",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T19:55:41+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b4b59fa3722e9824483f",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "category": "tech",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T19:30:32+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Small pipes could be a big business—if Autofac can automate it",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4c70e6688994f17a1c8c",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "category": "tech",
+      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T19:01:29+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google Finance lands on iPhone with a dedicated iOS app",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_0055e481ca001393adea",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "category": "tech",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:29:37+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Mistral takes aim at China’s open AI dominance with two new models",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_0c0a54ce3b9a3185f92c",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "category": "tech",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:09:35+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Lovable now lets you vibe-code native iOS and Android apps",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2993d2dadc30657cdd9c",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "category": "tech",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:00:31+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meta’s Muse wants to be the voice of your app",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8df9b0303556bd65845c",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "category": "tech",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:00:08+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Claude will now let you trigger tasks and write emails by voice",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6b7848cbbcd6b771ea84",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "category": "tech",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:42:57+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Nvidia’s board told to testify publicly about chip smuggling next year",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d8a32cc7f73f5326afbf",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "category": "tech",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:30:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5256d6111574cd6c68e8",
+      "title": "Introducing EmbeddingGemma for Biomedicine - blog.google",
+      "category": "ai",
+      "summary": "Introducing EmbeddingGemma for Biomedicine blog.google",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzhzNnByd3BkSFkxTVB5clp3TnNtbENEV1RkenJSQzdEZHFLekpPYThFVWRNUXpOMjIyNkpaZUNwZGRtbGtyOFFJbE1RT1JNckN1YjZ0V1VqTDBESk9ZVXN6YWFWa2dKZjhXWHBtWkJCQVZkdV9ZMld6UElDOFVtUFFqb00?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:08:55+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing EmbeddingGemma for Biomedicine - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_544751a2bdd941cf4015",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "category": "tech",
+      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_362c86341a27fc3d327f",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "category": "tech",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d8fd7d70039c85661e37",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "category": "tech",
+      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T16:57:03+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7dc6c657a6b610d5c06b",
+      "title": "The Accessibility Debt Of Vibe Coding - Smashing Magazine",
+      "category": "ux",
+      "summary": "The Accessibility Debt Of Vibe Coding Smashing Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GSDNlcGRqS2U2Nk1IYTJNZmItUnhSaUhQcGpIUWNjbENydDVMNkV5emE3RWFVWjNvdTZVaERlWGg2c3hqa2R3OVIzeFRFb09ha2FFMElIdTlONzhGbTRWNEhiWjFqMEljZ2tDWnZEWHlvYzVNTVZlTDRxUG8?oc=5",
+      "source": "Smashing Magazine",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T16:35:12+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "无障碍设计"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：The Accessibility Debt Of Vibe Coding - Smashing Magazine",
+      "priority": 4,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2a06c08b39c994b29110",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "category": "tech",
+      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T16:00:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9b72d0bbb916ae81ee17",
+      "title": "PerfectTed is making AI everyone’s advantage - OpenAI",
+      "category": "ai",
+      "summary": "PerfectTed is making AI everyone’s advantage OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90SzJLT0NWdkFWTG05Z2VDWWd6Sm9QN0pfUmFwN2M0eXQ2UEZTUTBodTlUZWY0aGk5aGRQQTh5UVZmN2ZqMVFLdi1xYjVKZlBPUXNNZm9JcTdYaUFuTEJRLTlLbC1FUE0?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T09:01:28+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：PerfectTed is making AI everyone’s advantage - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5cc653489a33d28533b0",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "category": "ux",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "source": "Smashing Magazine",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "无障碍设计"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：The Accessibility Debt Of Vibe Coding",
+      "priority": 4,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_b59656f5e99bd83b8be0",
       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
@@ -80,6 +560,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a9707d983cff2410073b",
+      "title": "Agentic tools in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "Agentic tools in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xaUJoclVzVTZMbUJhS3h2MzlZdmFHSGxtSkhxTThyaWJWX1ludHMxMmxvUEQxU2pDYXBzbDlGMm03WlNFUmVMMHFkMXZ3cEk0dHZpUVJvMFpFMXhqN2tzc3kzWFJBVk8wdW5wbXYtNEc2NHFlUHFBRg?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T22:36:51+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI Agent"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Agentic tools in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -325,6 +825,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_c8f86c6c24e9d2bca6b9",
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC",
+      "category": "tech",
+      "summary": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+      "source": "CNBC",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T16:00:01+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google launches its most powerful cyber AI model as rival labs weigh hacking risks - CNBC",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_adb876f0f9bb3e14475a",
       "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "category": "tech",
@@ -503,6 +1023,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1e025f524e938d5fa03d",
+      "title": "Migrate Figma Sites files to Figma Make - Figma Learn",
+      "category": "figma",
+      "summary": "Migrate Figma Sites files to Figma Make Figma Learn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOV85YVZ0dHBYNEdTdi1IY0FGSDRmbDZKR0Vsd09LTVlhZVpTNFRRSzFXR3Y2eU82bGFvUzN0NzRxeXYzUk9IQXRuaHB3ZGY1YWxsZXVmVXJzZ1FMY0xwVUJhUm1sUWowT0FXWGZtZzN0TEVhdm1rUE41UzdkUGhjMm9aRklIYm1mVVJSREFUT29BN1FSSDBsMTdldw?oc=5",
+      "source": "Figma Learn",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T22:07:11+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "原型与AI协同"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Migrate Figma Sites files to Figma Make - Figma Learn",
+      "priority": 4,
       "analysisType": "规则初筛"
     },
     {
@@ -1067,6 +1607,46 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_507ca82141043b1bcf0e",
+      "title": "Your AI design agent, native to the canvas - Figma",
+      "category": "figma",
+      "summary": "Your AI design agent, native to the canvas Figma",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNSkhPUDM0b1ZfUG9VR3F1SC15UTl5dGl0RjVBRnQxX0Jjd1dXN0FfdGZGeVZDM3JUazNweDJuSUozOXJSNnFRZVRaX0RaeXlNZkNlQzlUQXRUeGs2?oc=5",
+      "source": "Figma",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Your AI design agent, native to the canvas - Figma",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b56649edf3503ce8ab36",
+      "title": "Enterprise Signals - OpenAI",
+      "category": "ai",
+      "summary": "Enterprise Signals OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0pYT2E5MEduS2ViUE5jRXZMSUJ6akdkMnVCOVpTQUtKbXJUbzJvcjBkZzhabHhqSTJ4YlpEdlh3MjM2OHBpcG03bk80UHRYa2dBVlRR?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "企业落地"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Enterprise Signals - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_0cc2f4ffbaf9f830119b",
       "title": "Evidence from scaling agents at Anthropic - Anthropic",
       "category": "ai",
@@ -1363,6 +1943,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f8cc4e1bed89b0dd1e23",
+      "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg.com",
+      "category": "tech",
+      "summary": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3JxNzNvVEc4Z2hGS2lUM1ZWSDNubTRoSVFveVd1YlJ3VF9GRXpBT3d2aGowTGVLS3M3b3JIdDJxSkJvRzBfZ1E4UDBScjBtWVRGQVNnTU0xdTF1OGp5bnFKRDNrQkRjckxhajFEZWU3LU9BZkJYSWpTVGM4SWx4QjlfcXBET0kzZUlxRUs0em9NYmJMM21IVU9OZFNyZkdqTUwtZlZBRjM0bHNJX0Iw?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "added": "2026-12-18",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google Launches Gemini AI Agent to Compete With Meta, OpenAI - Bloomberg.com",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -23756,7 +24356,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 23,
+  "newCount": 30,
   "sourcesChecked": 7,
-  "archivedDays": 57
+  "archivedDays": 58
 }
