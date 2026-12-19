@@ -1,6 +1,306 @@
 {
-  "updatedAt": "2026-12-18T03:02:44.944907+00:00",
+  "updatedAt": "2026-12-19T02:58:11.447040+00:00",
   "articles": [
+    {
+      "id": "rss_d708091a6723af80a3bb",
+      "title": "Cybersecurity leaders are not alright",
+      "category": "tech",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T02:45:00+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cybersecurity leaders are not alright",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_95bd247ec7e8b6719c09",
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "category": "ai",
+      "summary": "Expanding our safeguards on AI research Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:45:19+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Expanding our safeguards on AI research - Anthropic",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d5df64c14f97ca2709da",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "category": "tech",
+      "summary": "The dire wolf story is coming apart.",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T01:10:18+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：What Colossal didn’t say about its dire wolves",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5c99a7bc270f56cea3cd",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "category": "tech",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T23:43:27+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_18cbf6337299eeaabbaf",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "category": "tech",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:30:13+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7db84c93c7561f097240",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "category": "tech",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:19:44+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3f540c56e9643756ea46",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "category": "tech",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T20:48:26+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e70ec0821b1e368750cf",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era - blog.google",
+      "category": "ai",
+      "summary": "Google’s 2026 year in review: Research breakthroughs for the agentic era blog.google",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:59:04+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI Agent"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google’s 2026 year in review: Research breakthroughs for the agentic era - blog.google",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_70a169b3a3d10420ef3b",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "category": "tech",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T19:29:10+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ebe9d0b9668493b0e699",
+      "title": "How we built Intelligent UI in ChatGPT - OpenAI",
+      "category": "ai",
+      "summary": "How we built Intelligent UI in ChatGPT OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:09:14+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：How we built Intelligent UI in ChatGPT - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a56a7e1114a779c1c555",
+      "title": "Market beyond your means - OpenAI",
+      "category": "ai",
+      "summary": "Market beyond your means OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMWtqbGdpa2tNbmxTdUMyYlhRVHlHYzJDTDNoZ1RtU1BKOF9wS1lNSHdESFRyM0tjN1U4WjROOGJzMGdZUWJFTWdsMnNfSno1ZHFhSXZ1eUZUT3lrTDVJ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:09:14+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Market beyond your means - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2b77ffd1854bc0ac6282",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "category": "tech",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T17:04:15+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cef16cc6c4f74a5dce19",
+      "title": "Gemini Helium: fast AI for high-volume workloads - blog.google",
+      "category": "ai",
+      "summary": "Gemini Helium: fast AI for high-volume workloads blog.google",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:35:20+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Gemini Helium: fast AI for high-volume workloads - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ac534ee91c945e322cf9",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "category": "tech",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI adds live video chat to ChatGPT",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3c6f291d612d25444c9d",
+      "title": "Apple iPhone 19 Pro and iPhone 20 Expected Release in 2027 - RS Web Solutions",
+      "category": "tech",
+      "summary": "Apple iPhone 19 Pro and iPhone 20 Expected Release in 2027 RS Web Solutions",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHcxNzdmemp0VFIxZ1BhWXNsa2pIUFlweWtOcWE5TjF5YkFzZFU2RGk1allWU3lEdXBNOHpXV2FoYU9ZMnpxTlVUcFBlS0QwV1N4aXFnSlJod2QtcW9WZ1lzdHFiS0VPa0JIMk9XNHhuS09YQzdRaE10VlFjYTZ6c0R3VW1pbVpyRWJfR3c5RGg?oc=5",
+      "source": "RS Web Solutions",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T03:00:00+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple iPhone 19 Pro and iPhone 20 Expected Release in 2027 - RS Web Solutions",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_eb7deedfa275d428bdb0",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -18,6 +318,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Thinking Machines launches its real-time AI model in limited preview, about seven months after first",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_35dacf6f9d4bd232286b",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "category": "tech",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T01:32:25+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Thinking Machines launches its real-time AI model in limited preview",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -59,6 +379,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_77f3af2350fc55f88b8d",
+      "title": "Figma MCP - Figma",
+      "category": "figma",
+      "summary": "Figma MCP Figma",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE8tZUZWX3RjQS1QQWo2aTFPTm9UWEgtOTdoNm1IY3VKbXMwOWxWMDk2blRyZG11Zm5HZE5SQ3RIMA?oc=5",
+      "source": "Figma",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T22:30:30+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Figma MCP - Figma",
+      "priority": 3,
       "analysisType": "规则初筛"
     },
     {
@@ -202,6 +542,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_450959e3964c8ed499ea",
+      "title": "What OpenAI's marketing team has been cooking with AI - OpenAI",
+      "category": "ai",
+      "summary": "What OpenAI's marketing team has been cooking with AI OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93SHBJRmpEbXFSalRiV182dGdNclNyUXIxWWVkU1dOMklNaURGdmdjbnQ1ZFNkNVpOdnJ2d0hvRmRMS2MwNVA2NjNqZms1OThlNW8tMFhxNnJmV05EMWltMHhPRDFVYmVUdGcwNEtYTQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:46:19+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：What OpenAI's marketing team has been cooking with AI - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_0055e481ca001393adea",
       "title": "Mistral takes aim at China’s open AI dominance with two new models",
       "category": "tech",
@@ -218,6 +578,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Mistral takes aim at China’s open AI dominance with two new models",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_2da0cabd4d032d52ca5c",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "category": "tech",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T18:29:37+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Mistral takes aim at China’s open AI dominance with 2 new models",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -338,6 +718,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：Introducing EmbeddingGemma for Biomedicine - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_bcf4c06bc25e007b6ab6",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights. - blog.google",
+      "category": "ai",
+      "summary": "Try the new Google Finance app on iOS for real-time market data and instant insights. blog.google",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNUU0VDhjLUxYNG9BWnJxNWlzdlFvNFoxR2tSUm5PRUpjUnpaS2RkSnJQUXBOTWp5d1BPZXBtY3FQQWRfRlV5V1pudlRpY0MwclNwb3lCODJXNU1yUk52NTVoanJremVNeWxqekI2SVFua2tUWXNpQ0N2N0tBN043N0hXZ3I0bDdyd3c?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:08:55+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Try the new Google Finance app on iOS for real-time market data and instant insights. - blog.google",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -1787,6 +2187,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_3361ee741ccd3a62040f",
+      "title": "Meet Skydive: Use your computer at the speed of thought - Announcements - OpenAI Developer Community",
+      "category": "ai",
+      "summary": "Meet Skydive: Use your computer at the speed of thought - Announcements OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2dzYmN5TnNXajRTVlR0MFZiZl95QkxmQ0tQVF9PVDl6ZnlhVFlWU2xkOFdadDVkNTdjYjlXNWpxbERrdjM3QzN2VEgwZ0R0dGJ5aVpJZF9sMjN2TjhtUnNVSnZkS3prTEd6eHg4a0tVV1Jsb0hCNHdReU9PZnZzWVpyVmZOdEpTRnFFVjdIb1d4d1poUGFiTw?oc=5",
+      "source": "OpenAI Developer Community",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T19:35:44+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Meet Skydive: Use your computer at the speed of thought - Announcements - OpenAI Developer Community",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_9fd47b0a634a36e7aace",
       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
       "category": "tech",
@@ -1984,6 +2404,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Apple to Launch Multiple iPhones and Smart Glasses in 2027 - Udaipur Kiran",
       "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5136881edaa622b86e03",
+      "title": "Astra 6.3 Quality drop a day after launch. And new guardrails - OpenAI Developer Community",
+      "category": "ai",
+      "summary": "Astra 6.3 Quality drop a day after launch. And new guardrails OpenAI Developer Community",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVnF5V3BmdXJkM1lDZ0ZiRWhzV1hxdUhlamFieGx2RWVFdXpITmwyU241cVo3Zm1Na25DbWhXOFdDUlRRWUlYMTNEWTBDRXlQVWRtbU92UGpMVjR6VXBqWmVMcXR3M3VUM2t5bnVNSElOeGVYVzdtX183Tk1oRzBEWnFhN29qRjNSOFJLYm03LVEwZFVON2lLV0lSMC1VNzlH?oc=5",
+      "source": "OpenAI Developer Community",
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T14:22:09+00:00",
+      "added": "2026-12-19",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Astra 6.3 Quality drop a day after launch. And new guardrails - OpenAI Developer Community",
+      "priority": 3,
       "analysisType": "规则初筛"
     },
     {
@@ -24356,7 +24796,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 30,
+  "newCount": 22,
   "sourcesChecked": 7,
-  "archivedDays": 58
+  "archivedDays": 59
 }
