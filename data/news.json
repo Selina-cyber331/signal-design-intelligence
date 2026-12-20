@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-19T02:58:11.447040+00:00",
+  "updatedAt": "2026-12-20T02:43:33.199504+00:00",
   "articles": [
+    {
+      "id": "rss_326c62d3422a719ee9cf",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "category": "tech",
+      "summary": "NYC passed a separate ban on December 12.",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T21:26:42+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cf47f028d4361821fcc7",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "category": "tech",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T20:43:28+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_92520f97a3936a46f032",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "category": "tech",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T20:05:57+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_01e4105c9349339b1e2c",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "category": "tech",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T18:00:00+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ce1aa0a68812581294fc",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "category": "tech",
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "source": "TechCrunch",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T17:23:18+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The best gadgets to make traveling easier this holiday season",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b5c518ba8b9ddd14cda6",
+      "title": "Apple to Launch Six iPhone Models and Four Devices in 2027 - RS Web Solutions",
+      "category": "tech",
+      "summary": "Apple to Launch Six iPhone Models and Four Devices in 2027 RS Web Solutions",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR2NkX1hZQ1M3dWZMUHF0NU5vMTR4VXlHY1liaW9FdkVLNnUzUmZFQlR0V2tpX2pZTnVzcTAyRDVyVU5PNG5mTjNiaUtwQjZxekc4X19DTUtXUkl2ZXNGbnlZSHVpNTdYaXNRZEVSb0VsdmNQUDFoY3plNFhLalFTOGlabXVicG43V3Zzd2laVFUyRHNBci0yZV81RXpUNXd0U09IX1FHcGhYOGw1a1E0N0V3?oc=5",
+      "source": "RS Web Solutions",
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:00:00+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple to Launch Six iPhone Models and Four Devices in 2027 - RS Web Solutions",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_d708091a6723af80a3bb",
       "title": "Cybersecurity leaders are not alright",
@@ -118,6 +238,26 @@
       ],
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_20276dde5a128f81fb3f",
+      "title": "Marketing plugin for ChatGPT - OpenAI",
+      "category": "ai",
+      "summary": "Marketing plugin for ChatGPT OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfNUtEMDFJYnBfUHZITVpxaVFlTnVVb0JLd09yMEZVRVhtRmpBcTlIMFFDN3RzY0d1TnF3b1JXVU1Vd2o4WVlrMTYtV3pCMUVXVFFBdWo1NGttQQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T22:08:40+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Marketing plugin for ChatGPT - OpenAI",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -262,6 +402,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_5906799a45301845afa0",
+      "title": "Introducing Gemini Helium - blog.google",
+      "category": "ai",
+      "summary": "Introducing Gemini Helium blog.google",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T16:35:20+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing Gemini Helium - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_ac534ee91c945e322cf9",
       "title": "OpenAI adds live video chat to ChatGPT",
       "category": "tech",
@@ -398,6 +558,26 @@
       ],
       "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
       "takeaway": "先阅读原文核对事实；重点关注：Figma MCP - Figma",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e11256f515cb748f4a85",
+      "title": "Figma MCP | Figma - Figma",
+      "category": "figma",
+      "summary": "Figma MCP | Figma Figma",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE8tZUZWX3RjQS1QQWo2aTFPTm9UWEgtOTdoNm1IY3VKbXMwOWxWMDk2blRyZG11Zm5HZE5SQ3RIMA?oc=5",
+      "source": "Figma",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T22:30:30+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：Figma MCP | Figma - Figma",
       "priority": 3,
       "analysisType": "规则初筛"
     },
@@ -742,6 +922,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_9094f97445feef181758",
+      "title": "Introducing Claude Conjectures - Anthropic",
+      "category": "ai",
+      "summary": "Introducing Claude Conjectures Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:02:10+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing Claude Conjectures - Anthropic",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_544751a2bdd941cf4015",
       "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
       "category": "tech",
@@ -879,6 +1079,26 @@
       "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
       "takeaway": "先阅读原文核对事实；重点关注：The Accessibility Debt Of Vibe Coding",
       "priority": 4,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9525ae2963280d7befe1",
+      "title": "Usage policies - OpenAI",
+      "category": "ai",
+      "summary": "Usage policies OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SWVMUEswN29PV0dTbTd3WlN1YkZtczJqZG1tcGxGMnAwV2ppU19SXzRLVkEzRjdkZlNlQnc3M2h3SFZydmNuNlpUaUhPSW9BdHBIb2J3?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T08:00:00+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Usage policies - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -1040,6 +1260,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f5773c987a64c97a0bb8",
+      "title": "What is ChatGPT Go? | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "What is ChatGPT Go? | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdFRlNWJtRjVqY3JhcWF5Z1hjSF9teGF5SU9IZ1M3QlY3V1d5YzVoSnFwT2xFb3BTVVM3NHBlbV83d2NJM29TYldMTlVzemZKd0prQVBINGpobUZHSHBpSC1pU2dlZFNxclE3ZEYwODA?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T20:56:08+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：What is ChatGPT Go? | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -2043,6 +2283,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：Enterprise Signals - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_575efd3bcdf46714675b",
+      "title": "Anthropic Economic Index Understanding AI’s effects on the economy - Anthropic",
+      "category": "ai",
+      "summary": "Anthropic Economic Index Understanding AI’s effects on the economy Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wcEZ6cjlBVzhrMXplMmJVWHFZN3owVk1BY0JBNEFFaEVpYzNjMWtpUlp4U1NaclhSQjcxU0w2ZmFHaFNZUlMwRHNQM09LSklrU3c?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T08:00:00+00:00",
+      "added": "2026-12-20",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic Economic Index Understanding AI’s effects on the economy - Anthropic",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -24796,7 +25056,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 22,
+  "newCount": 13,
   "sourcesChecked": 7,
-  "archivedDays": 59
+  "archivedDays": 60
 }
