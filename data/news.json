@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-20T02:43:33.199504+00:00",
+  "updatedAt": "2026-12-21T02:58:43.604712+00:00",
   "articles": [
+    {
+      "id": "rss_15cecc0e57e885f413b6",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "category": "tech",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T01:00:00+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_bae66100c25c32bc638a",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "category": "tech",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T21:48:42+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：‘Dune’ director says ‘there’s no AI in the film’",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d4261b5e526508fb0f11",
+      "title": "US Senate passes new chip export controls",
+      "category": "tech",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T21:05:06+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：US Senate passes new chip export controls",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f0a0248ddfd833015ffa",
+      "title": "The underrated pleasures of an internet radio",
+      "category": "tech",
+      "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "source": "TechCrunch",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T18:34:00+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：The underrated pleasures of an internet radio",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_9e328a1f13b1e76f910e",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "category": "tech",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T17:26:34+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_bed0534f09bd036fd34d",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "category": "tech",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "TechCrunch",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T17:05:00+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：TechCrunch Mobility: From a beer run to a driverless truck business",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_67f7f3071cfa788a6f9a",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "category": "tech",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T16:10:00+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_32ddf7e78f911bc21956",
+      "title": "Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
+      "category": "ai",
+      "summary": "Getting started with ChatGPT for Marketing | OpenAI Help Center OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX3JDSHZQVHB2aHRXOUVrVU94NWpmTmRRU1AyazJNbDc2LVRuWU9maVIzeEZRMjN1THJvQklmc1pBZUIyLTh2Y3lJYzlZMjRwSmFRbkdodmx0RHliUWMtVmdzS0pxcThKbC1lM2FpRkFWM2NfSkgxcnVfZ2diWXAyTUJJY2JSZk1jZE94SmREZnk?oc=5",
+      "source": "OpenAI Help Center",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T13:19:30+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Getting started with ChatGPT for Marketing | OpenAI Help Center - OpenAI Help Center",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_326c62d3422a719ee9cf",
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -319,6 +479,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8409e8d46167927fb2b5",
+      "title": "Top 10 UX Articles of 2026 - Nielsen Norman Group",
+      "category": "ux",
+      "summary": "Top 10 UX Articles of 2026 Nielsen Norman Group",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpaUVhcWNDZ3RBOF9ISi1lclJzN2YxN2NYMC0wU09BLXRJUGZ0Z3hHTWxQN0NOZXRrWEJVVVVqaEdqb2JXd1pkQ1VoRVhhY2dEMkthUFkzNFB1NjdxYzJzMw?oc=5",
+      "source": "Nielsen Norman Group",
+      "date": "2026-12-18",
+      "publishedAt": "2026-12-18T18:51:31+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "UX方法"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：Top 10 UX Articles of 2026 - Nielsen Norman Group",
+      "priority": 3,
       "analysisType": "规则初筛"
     },
     {
@@ -662,6 +842,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_d497c521a6159386ef11",
+      "title": "AI Support Engineer, Ads - San Francisco - OpenAI",
+      "category": "ai",
+      "summary": "AI Support Engineer, Ads - San Francisco OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPME1yTzdYSUxtVVRZWWMtUmoxdjNBRFNhV1FNWHZsRW9hZER5SERZMUN4Sl9vZGFhd0dVUG15d1hKWXpNOVktMEpNUXpBM0xCNWJTSlV6QnNVUERfMVFPVVhHdGxGOXktSFk5dFJEVW5rTUppZXFGdkhuVlNkb1lMamxpRzY5dw?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T20:31:42+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI Support Engineer, Ads - San Francisco - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_6465f78c0ed949557a6a",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "category": "tech",
@@ -918,6 +1118,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：Try the new Google Finance app on iOS for real-time market data and instant insights. - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_94d985e4c3fc77d842ad",
+      "title": "A new fund to help scientists validate AI-generated ideas - blog.google",
+      "category": "ai",
+      "summary": "A new fund to help scientists validate AI-generated ideas blog.google",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQm9CaG8ySERBZXpKcG90WDJ2TXdpZVB1RDNUX1B0S2VOajdsUTltVlFwQ1J3QUJZQ3ZSaUJHd2xNN08xOUpFM2RlV3VrMjdhelAtdHVraHpRNDh3NjRMekRsNXNvVXIwaEVSXzNDdExiRXpzcDFINkJ0MXFjVzlfREE1SEZxcXRXUlZFZFd5OThnQVdsRzJMNnNn?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T17:08:55+00:00",
+      "added": "2026-12-21",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：A new fund to help scientists validate AI-generated ideas - blog.google",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -25056,7 +25276,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 13,
+  "newCount": 11,
   "sourcesChecked": 7,
-  "archivedDays": 60
+  "archivedDays": 61
 }
