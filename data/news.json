@@ -1,6 +1,408 @@
 {
-  "updatedAt": "2026-12-21T02:58:43.604712+00:00",
+  "updatedAt": "2026-12-22T04:44:33.798062+00:00",
   "articles": [
+    {
+      "id": "rss_9ea2ddfcb3106d52c76b",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "category": "tech",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:55:48+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_1ec624c5d41e0dcd7fc2",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "category": "tech",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:46:02+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5e69a45569e522a6a1f8",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "category": "tech",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:41:00+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Less diligence, smaller stakes — how VC has changed in the last decade",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_45ddceebfd1d7a1423f4",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "category": "tech",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:35:40+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_91315e8262f64420a072",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "category": "tech",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T21:31:09+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品",
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Slate Auto starts production of its low-cost analog EV pickup truck",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b6c582a092528bb48662",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+      "category": "ai",
+      "summary": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T20:37:25+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "模型能力"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ab084a840e39c82ad767",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "category": "tech",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T20:14:47+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_e5734412ebdff0d81bd4",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+      "category": "ai",
+      "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "source": "Anthropic",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T20:02:35+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_b6003bcc5497b097d1f2",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "category": "tech",
+      "summary": "Pricing will remain the same for both models.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T19:30:00+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_7dba658e2f3754c34bdf",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "category": "tech",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T18:13:37+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Another AI employee leaves Google over frontier pacing concerns",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_77677c603e0bcdb02871",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "category": "tech",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T18:05:35+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_a31dcdb0ce4d6ab27a4f",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "category": "tech",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:42:29+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "隐私安全",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Proton takes on Google Translate with a privacy-focused translation service",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c50ecf936fa337ef817d",
+      "title": "OpenAI Voyager interest form for enterprise teams - OpenAI",
+      "category": "ai",
+      "summary": "OpenAI Voyager interest form for enterprise teams OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE83dmwwUmU1R0I2QjhsYXFVcnhRUjNwX1ZUNFhXUU9oNTRnQnlqZGc0YkY2bi1IaWJLclZCNmNKajFaVFdMUzdn?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:12:35+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "企业落地"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI Voyager interest form for enterprise teams - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_27098903f8dc4924a1f4",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "category": "tech",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Earendil releases Pi Roam, an open source agentic operating system",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6e180740d9971ce0d9d2",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "category": "tech",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T16:42:11+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8740361d49eb31adc546",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "category": "tech",
+      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:56:40+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_284586f0bf35dd0ec935",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "category": "tech",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:52:36+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_69a47e74951a5dba1afd",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "category": "tech",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:34:10+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4ed8c85376b6bd51c705",
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada - OpenAI",
+      "category": "ai",
+      "summary": "Addendum to GPT-6.3 Astra System Card: GPT-Ada OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiSlNxbkwySmFRcEt4VGZheWlTR3cxMUg2aDR3YTItVk5VSmlMbndpNmZGMDdySktDUFJSblFVWXFhbmw3WU5sSzVSM0g1YVV1Uy1fbWln?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:04:35+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Addendum to GPT-6.3 Astra System Card: GPT-Ada - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d822fdd98a606f771d10",
+      "title": "The next generation of game development - OpenAI",
+      "category": "ai",
+      "summary": "The next generation of game development OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T13:54:17+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：The next generation of game development - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_15cecc0e57e885f413b6",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -779,6 +1181,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ef4784e9af20132cbb98",
+      "title": "How We Built a Data Ecosystem for AI Agents - Figma",
+      "category": "figma",
+      "summary": "How We Built a Data Ecosystem for AI Agents Figma",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14TXV6VEFnRTVIMUZOSGN0VWZzTEhWQzlZdi13QVhYUnVtcWIxZ0VMdTJlZjd4Y1JwbGw0UG83ZzI1WkJIU3pkWTdIWVlJWkliTV9yY3Qza3ZPQWJ3S1NjUEtJeVFvRDlWTGlCZ2Zxb1FmMGR2ZTZmVUFsYw?oc=5",
+      "source": "Figma",
+      "date": "2026-12-17",
+      "publishedAt": "2026-12-17T22:09:18+00:00",
+      "added": "2026-12-22",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "Figma工作流"
+      ],
+      "learning": "评估是否能优化组件、原型或设计交付的日常步骤。",
+      "takeaway": "先阅读原文核对事实；重点关注：How We Built a Data Ecosystem for AI Agents - Figma",
+      "priority": 3,
       "analysisType": "规则初筛"
     },
     {
@@ -25276,7 +25698,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 11,
+  "newCount": 21,
   "sourcesChecked": 7,
-  "archivedDays": 61
+  "archivedDays": 62
 }
