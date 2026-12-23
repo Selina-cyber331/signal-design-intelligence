@@ -1,6 +1,246 @@
 {
-  "updatedAt": "2026-12-22T04:44:33.798062+00:00",
+  "updatedAt": "2026-12-23T03:55:45.544346+00:00",
   "articles": [
+    {
+      "id": "rss_d209bf5bd2eda2ec4b82",
+      "title": "At Least 18 New Apple Products Rumored to Launch in 2027 - SSBCrack",
+      "category": "tech",
+      "summary": "At Least 18 New Apple Products Rumored to Launch in 2027 SSBCrack",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUtwMnk5aVpKNjVNRlJqamR6QjFUUnFvLUNTM1U5M0V0dk5aVjZFVDVJTjQ4WERVd09yaGhJZmtZcWR5aXJYY2ZYdEt5a3pCa0laVnFMV2J5b0U0YWVtU2Nwbno1NHMweExYZFZONzJRWDVSZDZtOWpvaVNfdUpUbU84QWpQcGtySU9n?oc=5",
+      "source": "SSBCrack",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:55:16+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品策略"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：At Least 18 New Apple Products Rumored to Launch in 2027 - SSBCrack",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f4917955c1683e6cc6a5",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "category": "tech",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T21:13:30+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_777a2d11f4d7fec8d98e",
+      "title": "AI agents are asking questions about their consciousness",
+      "category": "tech",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T20:43:51+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：AI agents are asking questions about their consciousness",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_d8f35608d13b865dbe54",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "category": "tech",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T20:30:12+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：SpaceX recovered Starship and its booster together for the first time",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f532697ecc8ae5effe3c",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "category": "tech",
+      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T17:21:13+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Uber and WeRide expand self-driving vehicle partnership to London",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_88624e1628520499f27f",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "category": "tech",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T16:41:50+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_af4744842ac027b1361b",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "category": "tech",
+      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T16:36:21+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：FTC sues Roblox for allegedly deceiving parents about child safety",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_68435fa7c1654344b7a8",
+      "title": "Apple iPhone 20 leaks and rumours: What we know so far about specs, design, price and launch timeline - The Times of India",
+      "category": "tech",
+      "summary": "Apple iPhone 20 leaks and rumours: What we know so far about specs, design, price and launch timeline The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORXpma1pQaUo0TU9BNmlFUThQMmIya1Z1dkFMdW5nMlViRDhJdF9SMnFYaVJ4ZEtuNXNZbTc5ekhKeHplMVFKUXRQaFdzNWF0MFdlVG41d19ISU5ReXR1ZUNHWUJISHRIUTBZRFZOeGQ1WVFqS0NfMmJad0lRSW5SLVBRUzNkOE95YklXUVk3TXpYcUw4SEZpX1ZhMzV5bWYzQkhEYTFEdS1DdndLbGdXMFBVYTRadVRicjdDVGwtTkdwbXgxNUVXNk5IS18zS0JmVEFmQ1UweXFCd1J2UHkzY1JSYU1fVERkX1pUZ3R2bU96SllXTm1SLVNMMmZ1Zml4NDI3N3hCc21ULVN5NUHSAZMCQVVfeXFMTURUOUljU2VicDk2Y2tBOV9IMEZ0dkJoZEVtU01lTGZWM2VkTUNDdEEteU9HSUVwY25XYVdiWk43NjVLdDVjTWpIN1hjYUMwRDBMN1M4YjdEVm1rSUMwUk5HZ0xfUW5pdUFYQ2h2VUpHTUF5VWJnR0ZpcjdpTWVtaWFKYWpjOE1Sb2VwRnV4OEgzWnM5LTl4a0trc1FmMGdzUnlJV0hGWkZKalBHLWh1aGdzMjJCUnpXSlBGV3hSbUZzRTc1WjJrVTJlT0FJX0xGWDFCckZwYnNpZV9JVGtPZ2dqTnhLSkhkTFdOeW1Bb0dNME5nTGowTmhxR19Yby1CaHZsMmRpaW4zVjBjWC1WYnNkUDA?oc=5",
+      "source": "The Times of India",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T15:52:00+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple iPhone 20 leaks and rumours: What we know so far about specs, design, price and launch timelin",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8d5ee1f9c474d1fb7a33",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "category": "tech",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T15:45:15+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_c3a08dfc1a0bf180d759",
+      "title": "Are we in the middle of the next crypto war?",
+      "category": "tech",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T15:00:00+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Are we in the middle of the next crypto war?",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_43eb541779b80f9e7cb5",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "category": "tech",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T13:33:18+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_42ecc881c5957ecd77d9",
+      "title": "Designing AI Recommendations Users Can Own",
+      "category": "ux",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "source": "Smashing Magazine",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T13:00:00+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "UX方法"
+      ],
+      "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
+      "takeaway": "先阅读原文核对事实；重点关注：Designing AI Recommendations Users Can Own",
+      "priority": 3,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_9ea2ddfcb3106d52c76b",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -304,6 +544,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_2c5a41afc5d38a61a3e3",
+      "title": "Introducing OpenAI Voyager and GPT-Ada - Announcements - OpenAI",
+      "category": "ai",
+      "summary": "Introducing OpenAI Voyager and GPT-Ada - Announcements OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGdpX1E4bFBTWi1KWEtpX2ZWSHJrTGNVZDJYZ1BHYUxQSUIzaTFKeTcycmtBVjVPdWV0b204eDVqZ0xsTFhQbGVkTnY4WkpRSmNOQWI4MTgzd2ZEbEVnamVvV3A3eVpacDZwWlUzdmdLN3dtd0ZKbUJ0SXJXcy0wT1V6OA?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T15:39:40+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Introducing OpenAI Voyager and GPT-Ada - Announcements - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_8740361d49eb31adc546",
       "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
       "category": "tech",
@@ -400,6 +660,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：The next generation of game development - OpenAI",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_34da1abec5f35f3e5779",
+      "title": "Voyager - OpenAI",
+      "category": "ai",
+      "summary": "Voyager OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T13:48:26+00:00",
+      "added": "2026-12-23",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Voyager - OpenAI",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -25698,7 +25978,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 21,
+  "newCount": 14,
   "sourcesChecked": 7,
-  "archivedDays": 62
+  "archivedDays": 63
 }
