@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-23T03:55:45.544346+00:00",
+  "updatedAt": "2026-12-24T03:58:49.484887+00:00",
   "articles": [
+    {
+      "id": "rss_e612f001b7eb7dcceaee",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "category": "tech",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T22:19:38+00:00",
+      "added": "2026-12-24",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal gove",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3438b5e7053aeeeead5d",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "category": "tech",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "source": "TechCrunch",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T19:27:01+00:00",
+      "added": "2026-12-24",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Tesla delivers its first Cybercab to a private customer",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_40d9b4e660b9172d2abf",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "category": "tech",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T18:51:10+00:00",
+      "added": "2026-12-24",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Inside Anthropic, AI agents run the show and humans try to catch up",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_4a36846304fba05dfa8c",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "category": "tech",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T18:12:10+00:00",
+      "added": "2026-12-24",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3b713cfc49bf74c0ddf9",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "category": "tech",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T16:43:29+00:00",
+      "added": "2026-12-24",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_cfc55b07ebd27a4b50ad",
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "category": "tech",
+      "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "source": "TechCrunch",
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T14:24:32+00:00",
+      "added": "2026-12-24",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_d209bf5bd2eda2ec4b82",
       "title": "At Least 18 New Apple Products Rumored to Launch in 2027 - SSBCrack",
@@ -239,6 +359,26 @@
       "learning": "对照当前项目，思考如何把相关方法用于调研、验证或设计决策。",
       "takeaway": "先阅读原文核对事实；重点关注：Designing AI Recommendations Users Can Own",
       "priority": 3,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_09fe8a3830b7d6f8a4da",
+      "title": "Bringing Connected Apps to AI Mode in Search and the Gemini app in India - blog.google",
+      "category": "ai",
+      "summary": "Bringing Connected Apps to AI Mode in Search and the Gemini app in India blog.google",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXBzRjJMTTRrNEpPZXd3LVRZalhqd2RXaTFkRV83N2tBUHZWU2NlczdfaTJVV0lZTE1EVE96Wkg5cVp2U3c2LU50S2lOT2owZ3NMSEtNdmttU1BCclNxOVFIcEtQRE50RzdmTi1KdmloSWZFNDh3Z0FmVjFnblItbFpacVhQRzYyajJqUUpNWWZqb21hLTVqRkUtdTA5Z3RtVEFDQjExS2MxekxPZ3lHVjR4Zw?oc=5",
+      "source": "blog.google",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T03:57:30+00:00",
+      "added": "2026-12-24",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Bringing Connected Apps to AI Mode in Search and the Gemini app in India - blog.google",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -25978,7 +26118,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 14,
+  "newCount": 7,
   "sourcesChecked": 7,
-  "archivedDays": 63
+  "archivedDays": 64
 }
