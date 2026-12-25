@@ -1,6 +1,147 @@
 {
-  "updatedAt": "2026-12-24T03:58:49.484887+00:00",
+  "updatedAt": "2026-12-25T03:45:24.540387+00:00",
   "articles": [
+    {
+      "id": "rss_592c395920e65dad607d",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "category": "tech",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T22:32:42+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：In defense of OpenAI’s anti-capitalist poet AI agents",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_ba7f5497e28f1dcead6b",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "category": "tech",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T16:38:02+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5de41e23da492c63ac54",
+      "title": "Why tech made us feel insane this year",
+      "category": "tech",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T16:01:28+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Why tech made us feel insane this year",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_3e77be20affdb0132985",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "category": "tech",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "source": "TechCrunch",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T15:40:17+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Roblox to pay $75M to settle Texas child safety lawsuit",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_8803493916dc988366e6",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "category": "tech",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T15:00:00+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Popular to-do app Things now works with ChatGPT and Claude",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_5506b0b90cdc64214a41",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "category": "tech",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "TechCrunch",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T13:45:26+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "隐私安全",
+        "AI产品"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_6cdeaf9d8b812e9906ea",
+      "title": "iPhone 20 leaks: Release date, price, design and what happened to iPhone 19 - Gulf News",
+      "category": "tech",
+      "summary": "iPhone 20 leaks: Release date, price, design and what happened to iPhone 19 Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmhBS1ZydEFWM3RITGgzck8teklqZmpRcm9UWGY3b0N1VExhT0Rhb000Szl3MGNHSVZ2a1lnOWxyY096bHp0WjlVbXVtX203VnZzV2tmdm5zSHU5NUhNdFN4c1dNN2ZjU0hteDkyX1hmdXFYMmRoRjI5Sm5EWF81ajhDeU1HMUw1d3pCUUV5cVNud3F0SkVnR0JhWHJhaDlJWGRJbGJlM3gyMVcyOHpZOFZqRDZJMmPSAccBQVVfeXFMT2JhUXh0bWo1LXhrM3JkTE1oZHhfQUR2WFExblVxYjlnU3djQkxqeHhXb3BDdDBTMmcxSUxCVkYybUJ6cUJBVDJZXzJ2UDM0Zy0tV2ZCY2ZZLXU0eGM5R19jUVZPWEVTbkdIcGo1WFhhRjhtSnNCREhIVk9IZUNoZzdHMkg4RFhRVGtJMFJlSGZhZXh0U2dlcFgyOVZTUEwyRlQ2T0ZXS0hRVU1KQm1wS1d0LS0xZmNPbEgxMlRjZ045UThkQzA2Yw?oc=5",
+      "source": "Gulf News",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T06:44:54+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：iPhone 20 leaks: Release date, price, design and what happened to iPhone 19 - Gulf News",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
     {
       "id": "rss_e612f001b7eb7dcceaee",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -142,6 +283,26 @@
       "analysisType": "规则初筛"
     },
     {
+      "id": "rss_5c06202efce8cd407946",
+      "title": "Apple to launch iPad mini with a new design - TechPana",
+      "category": "tech",
+      "summary": "Apple to launch iPad mini with a new design TechPana",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOSjZNUE9iS1dMQ1o2NDlxYm1IU2x6ZzUydEtyZXVFNUQwQnYtWUFUaF85SnhLMlZ2Q0ZPRnF1TTQwdlRhdnVuWVlBenkxYjhlY0NvSTdjb09UTWN6Tl9YTURpbk40MkJ1RHZ2YVY3NUlPTVRKQ3lIZ3g0SjhWTXJ3emFSVDBFblZYeVVGczVKemxwN0ltM3R2LXBLQ0wtRHRlS0hteGNlNnB0REdlUjNoQXlzX0NzaEJqbGZRWGxUdlh5S3RTZVVoQ0J5WmpFWWx1MDN5cHNUSVZTUWFsS09fbG1zTDFvX0l3ZmtFWW8zUGIwcjQyVVN0Zmx1d1VMalAyNzZmWTh0SGhYZGhyQWZIOExHRFVlaF85UHdnM3loSWh5RTBWazF6MUQ5Q1BQeUxlcnJySkFTeW96dXp5Z0E?oc=5",
+      "source": "TechPana",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T21:31:47+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "产品趋势"
+      ],
+      "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
+      "takeaway": "先阅读原文核对事实；重点关注：Apple to launch iPad mini with a new design - TechPana",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
       "id": "rss_f4917955c1683e6cc6a5",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "category": "tech",
@@ -199,6 +360,26 @@
       "learning": "观察产品定位、交互决策和用户价值能否迁移到你的项目。",
       "takeaway": "先阅读原文核对事实；重点关注：SpaceX recovered Starship and its booster together for the first time",
       "priority": 1,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_f1e4130d74c3742cb252",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
+      "category": "ai",
+      "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T19:03:18+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
+      "priority": 2,
       "analysisType": "规则初筛"
     },
     {
@@ -378,6 +559,26 @@
       ],
       "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
       "takeaway": "先阅读原文核对事实；重点关注：Bringing Connected Apps to AI Mode in Search and the Gemini app in India - blog.google",
+      "priority": 2,
+      "analysisType": "规则初筛"
+    },
+    {
+      "id": "rss_31a9a412927789650614",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3 - OpenAI",
+      "category": "ai",
+      "summary": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3 OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFUUlqWldrbHpoUlFaMUZ6VUVlZzhsLTFOaExSQUNxQmFIWEJLXzNxbmlhQy1hekNWX2hOYTh2eURyMjJEUXNDc1NqQUtOY1JTeDBYeFJuNjdsTnNEZHhQMFBmYmNmcXJ5ZWItY09mZjc0cTF3?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-22",
+      "publishedAt": "2026-12-22T01:06:11+00:00",
+      "added": "2026-12-25",
+      "saved": false,
+      "automatic": true,
+      "keywords": [
+        "AI应用"
+      ],
+      "learning": "辨别新能力适合解决什么真实设计问题，并安排一次小规模试用。",
+      "takeaway": "先阅读原文核对事实；重点关注：Hebbia gets the right answer in 40% fewer steps with GPT-6.3 - OpenAI",
       "priority": 2,
       "analysisType": "规则初筛"
     },
@@ -26118,7 +26319,7 @@
     }
   ],
   "status": "ok",
-  "newCount": 7,
+  "newCount": 10,
   "sourcesChecked": 7,
-  "archivedDays": 64
+  "archivedDays": 65
 }
